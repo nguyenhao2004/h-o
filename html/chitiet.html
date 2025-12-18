@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Chi tiết sản phẩm - Cafe Night</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-dark": "#221910",
+                        "surface-dark": "#342a20",
+                        "border-dark": "#483623",
+                        "text-secondary": "#c9ad92"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display text-white overflow-x-hidden min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/95 backdrop-blur-md">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between gap-4">
+                <div class="flex items-center gap-8">
+                    <a class="flex items-center gap-2 group" href="../index.html">
+                        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+                            <span class="material-symbols-outlined text-xl">local_cafe</span>
+                        </div>
+                        <h1 class="text-lg font-bold tracking-tight text-white group-hover:text-primary transition-colors">Cafe Night</h1>
+                    </a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="./giohang.html"><button
+                            class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-surface-dark text-white hover:bg-primary hover:text-white transition-all group">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                            <span id="cart-count"
+                                class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white shadow-sm">0</span>
+                        </button></a>
+                    <a id="personal-account-link" href="./dangnhap.html"><button
+                            class="flex h-10 w-10 items-center justify-center rounded-xl bg-surface-dark text-white hover:bg-primary hover:text-white transition-all">
+                            <span class="material-symbols-outlined">account_circle</span>
+                        </button></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="product-detail-container" class="flex-grow">
+        <!-- Breadcrumbs -->
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-wrap gap-2 text-sm items-center">
+                <a href="../index.html" class="text-text-secondary hover:text-primary transition-colors">Trang chủ</a>
+                <span class="text-text-secondary">/</span>
+                <a href="../index.html#menu" class="text-text-secondary hover:text-primary transition-colors">Thực đơn</a>
+                <span class="text-text-secondary">/</span>
+                <span id="breadcrumb-product-name" class="text-white font-medium">Tên sản phẩm</span>
+            </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Product Image -->
+                <div class="aspect-square lg:aspect-[4/3] rounded-2xl bg-surface-dark bg-cover bg-center shadow-lg" id="product-image">
+                    <!-- Image will be set via JS -->
+                </div>
+
+                <!-- Product Info -->
+                <div class="flex flex-col gap-5">
+                    <h1 id="product-name" class="text-4xl lg:text-5xl font-black text-white tracking-tight">Tên sản phẩm</h1>
+                    
+                    <div class="flex items-center gap-4">
+                        <div class="flex items-center gap-1">
+                            <span class="material-symbols-outlined text-yellow-400" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span id="product-rating" class="text-white font-bold text-lg">4.8</span>
+                            <span id="product-reviews" class="text-text-secondary text-sm">(120 đánh giá)</span>
+                        </div>
+                        <div class="h-4 w-px bg-border-dark"></div>
+                        <span class="text-green-400 font-medium text-sm">Còn hàng</span>
+                    </div>
+
+                    <p id="product-description" class="text-text-secondary leading-relaxed">
+                        Mô tả chi tiết về sản phẩm sẽ được hiển thị ở đây. Nó sẽ cung cấp cho khách hàng cái nhìn sâu hơn về hương vị, thành phần và câu chuyện đằng sau món ăn/đồ uống.
+                    </p>
+                    
+                    <!-- Drink Options Container (hidden by default) -->
+                    <div id="drink-options-container" class="hidden space-y-5">
+                        <!-- Size Options -->
+                        <div class="flex flex-col gap-3">
+                            <span class="text-white font-bold text-sm uppercase tracking-wide">Kích thước</span>
+                            <div id="size-options" class="flex flex-wrap gap-3">
+                                <!-- Size options will be injected by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Sugar/Ice Options -->
+                        <div class="grid grid-cols-2 gap-5">
+                            <div class="flex flex-col gap-3">
+                                <span class="text-white font-bold text-sm uppercase tracking-wide">Lượng đường</span>
+                                <div id="sugar-options" class="flex flex-wrap gap-2">
+                                    <!-- Sugar options will be injected by JS -->
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <span class="text-white font-bold text-sm uppercase tracking-wide">Lượng đá</span>
+                                <div id="ice-options" class="flex flex-wrap gap-2">
+                                    <!-- Ice options will be injected by JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Topping Options -->
+                        <div class="flex flex-col gap-3">
+                            <span class="text-white font-bold text-sm uppercase tracking-wide">Thêm Topping</span>
+                            <div id="topping-options" class="flex flex-col gap-2">
+                                <!-- Topping options will be injected by JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="h-px bg-border-dark"></div>
+
+                    <!-- Price & Quantity -->
+                    <div class="p-4 bg-surface-dark border border-border-dark rounded-xl flex items-center justify-between">
+                        <div class="flex flex-col">
+                            <span class="text-sm text-text-secondary">Giá</span>
+                            <span id="product-price" class="text-3xl font-bold text-primary">0đ</span>
+                        </div>
+                        <!-- Quantity Selector -->
+                        <div class="flex items-center gap-2">
+                            <button id="decrease-quantity" class="flex items-center justify-center w-10 h-10 rounded-lg bg-border-dark hover:bg-primary/80 transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                                <span class="material-symbols-outlined">remove</span>
+                            </button>
+                            <input id="quantity-input" type="number" value="1" min="1" class="w-14 h-10 text-center bg-transparent border-y border-border-dark text-white font-bold focus:outline-none">
+                            <button id="increase-quantity" class="flex items-center justify-center w-10 h-10 rounded-lg bg-border-dark hover:bg-primary/80 transition-colors">
+                                <span class="material-symbols-outlined">add</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Add to Cart Button -->
+                    <button id="add-to-cart-button" class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all hover:scale-[1.02] transform active:scale-95">
+                        <span class="material-symbols-outlined">add_shopping_cart</span>
+                        Thêm vào giỏ hàng
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div id="related-products-section" class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 pb-16 hidden">
+            <div class="border-t border-border-dark pt-12">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="text-3xl font-bold text-white">Sản phẩm liên quan</h2>
+                    <a href="../index.html#menu" class="text-sm font-medium text-primary hover:underline">Xem tất cả</a>
+                </div>
+                <div id="related-products-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                    <!-- Related products will be injected by JS -->
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Fallback for product not found -->
+        <div id="product-not-found" class="hidden text-center py-20">
+            <span class="material-symbols-outlined text-6xl text-text-secondary/50">sentiment_dissatisfied</span>
+            <h2 class="mt-4 text-2xl font-bold text-white">Không tìm thấy sản phẩm</h2>
+            <p class="text-text-secondary mt-2">Sản phẩm bạn đang tìm kiếm không tồn tại hoặc đã bị xóa.</p>
+            <a href="../index.html" class="mt-6 inline-block bg-primary text-white font-bold py-3 px-6 rounded-xl">
+                Quay về trang chủ
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2"></div>
+
+    <script src="../js/app.js"></script>
+</body>
+
+</html>

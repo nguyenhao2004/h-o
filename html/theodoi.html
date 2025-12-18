@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Theo dõi đơn hàng - Cafe Night</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "card-dark": "#2c2217",
+                        "border-dark": "#483623",
+                        "text-secondary": "#c9ad92"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased flex flex-col min-h-screen">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-background-light dark:bg-[#1a120b] border-b border-gray-200 dark:border-border-dark">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Logo -->
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight dark:text-white">Cafe Night</h2>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex flex-1 justify-end items-center gap-8">
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300" href="../index.html">Trang chủ</a>
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300" href="./lienhe.html">Liên hệ</a>
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300" href="./gioithieu.html">Giới thiệu</a>
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300" href="./khuyenmai.html">Khuyến mãi</a>
+
+</div>
+<div class="flex items-center gap-3">
+
+</div>
+</nav>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+<!-- Search Section -->
+<section class="w-full bg-white dark:bg-card-dark rounded-xl p-6 md:p-10 shadow-sm border border-gray-100 dark:border-border-dark">
+<div class="flex flex-col md:flex-row gap-6 items-center justify-between">
+<div class="flex flex-col gap-2 max-w-xl">
+<h1 class="text-2xl md:text-3xl font-bold dark:text-white">Tra cứu đơn hàng</h1>
+<p class="text-gray-500 dark:text-text-secondary">Nhập mã đơn hàng để xem trạng thái chi tiết và vị trí tài xế.</p>
+</div>
+<div class="w-full md:w-auto flex-1 max-w-lg">
+<form class="relative flex w-full items-center">
+<input class="w-full h-12 pl-4 pr-32 rounded-xl bg-gray-100 dark:bg-[#1a120b] border-transparent focus:border-primary focus:bg-white dark:focus:bg-[#221910] focus:ring-0 text-gray-900 dark:text-white placeholder-gray-400" placeholder="VD: CN-2023-8899" type="text" value="CN-2023-8899"/>
+<button class="absolute right-1 top-1 bottom-1 px-4 bg-primary hover:bg-primary/90 text-white rounded-lg text-sm font-bold transition-colors" type="button">
+                            Theo dõi
+                        </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Tracking Dashboard -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Status & Timeline (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- Status Card -->
+<div class="bg-primary/10 border border-primary/20 dark:border-primary/20 rounded-xl p-6">
+<div class="flex items-start justify-between mb-4">
+<div>
+<p class="text-sm text-primary font-bold uppercase tracking-wide mb-1">Trạng thái hiện tại</p>
+<h3 class="text-2xl font-bold dark:text-white">Đang giao hàng</h3>
+</div>
+<div class="bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined text-[28px]">local_shipping</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="h-1.5 w-full bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4 rounded-full"></div>
+</div>
+<span class="text-sm font-bold text-primary whitespace-nowrap">75%</span>
+</div>
+<p class="mt-4 text-sm dark:text-text-secondary">Tài xế đang cách bạn 1.2km và đang di chuyển nhanh.</p>
+</div>
+<!-- ETA & Timeline -->
+<div class="bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-border-dark overflow-hidden flex flex-col flex-1">
+<div class="p-6 border-b border-gray-100 dark:border-border-dark">
+<p class="text-sm text-gray-500 dark:text-text-secondary mb-1">Thời gian dự kiến nhận hàng</p>
+<p class="text-3xl font-bold text-primary tracking-tight">15-20 phút</p>
+</div>
+<div class="p-6">
+<div class="grid grid-cols-[40px_1fr] gap-x-3">
+<!-- Step 1: Done -->
+<div class="flex flex-col items-center gap-1 pt-1">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[16px]">receipt_long</span>
+</div>
+<div class="w-[2px] bg-primary h-full grow min-h-[40px]"></div>
+</div>
+<div class="pb-8 pt-1">
+<h4 class="text-base font-bold dark:text-white leading-none mb-1">Đơn hàng đã đặt</h4>
+<p class="text-sm text-gray-500 dark:text-text-secondary">18:30 - Chúng tôi đã nhận được đơn hàng của bạn.</p>
+</div>
+<!-- Step 2: Done -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-primary h-2"></div>
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[16px]">soup_kitchen</span>
+</div>
+<div class="w-[2px] bg-primary h-full grow min-h-[40px]"></div>
+</div>
+<div class="pb-8 pt-1">
+<h4 class="text-base font-bold dark:text-white leading-none mb-1">Đang chuẩn bị</h4>
+<p class="text-sm text-gray-500 dark:text-text-secondary">18:35 - Barista đang pha chế đồ uống.</p>
+</div>
+<!-- Step 3: Active -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-primary h-2"></div>
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white shadow-[0_0_15px_rgba(238,140,43,0.5)]">
+<span class="material-symbols-outlined text-[16px]">two_wheeler</span>
+</div>
+<div class="w-[2px] bg-gray-200 dark:bg-border-dark h-full grow min-h-[40px]"></div>
+</div>
+<div class="pb-8 pt-1">
+<h4 class="text-base font-bold text-primary leading-none mb-1">Đang giao hàng</h4>
+<p class="text-sm text-gray-500 dark:text-text-secondary">18:45 - Tài xế Nguyễn Văn A đã nhận đơn.</p>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-gray-200 dark:bg-border-dark h-2"></div>
+<div class="flex items-center justify-center size-8 rounded-full bg-gray-200 dark:bg-border-dark text-gray-400">
+<span class="material-symbols-outlined text-[16px]">home</span>
+</div>
+</div>
+<div class="pt-1">
+<h4 class="text-base font-medium text-gray-400 dark:text-gray-500 leading-none mb-1">Đã giao hàng</h4>
+<p class="text-sm text-gray-400 dark:text-gray-600">Dự kiến 19:05</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Map & Driver & Receipt (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Map Container -->
+<div class="relative w-full h-[320px] md:h-[400px] bg-gray-800 rounded-xl overflow-hidden border border-gray-100 dark:border-border-dark group">
+<!-- Map Image -->
+<img alt="Dark themed map of city streets at night with navigation routes" class="w-full h-full object-cover opacity-60 group-hover:opacity-70 transition-opacity" data-location="Ho Chi Minh City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCirgkvwIjkP1aCzinn660Xt87DDUg1wVyEmxQuoKIjSZJkTuZwFbhKPyJ5dJGoZSv7DbWDgi7OwCdHrN_NZiRI9XQoG2yKTqrHjbvhddral_XwwpROt3sAcFL3pnwCQxhs9lTUXNaTjMZcoUedmU2rIRCD3T8OicZTkxipjtfInNUBGsHWPUMhP2gvyBqaZJYI7L8HL1Ny3HN4EAQ9hYIOS30W8Kv6zqWrINrTk5509bXfwuLOeZUbhBa_tvb1T9ILJbVgUr3ZqFdc"/>
+<!-- Map Overlay UI Elements -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/60 pointer-events-none"></div>
+<!-- Driver Pin (Simulated) -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-primary text-white p-2 rounded-full shadow-lg animate-bounce">
+<span class="material-symbols-outlined text-[24px]">two_wheeler</span>
+</div>
+<div class="w-3 h-1.5 bg-black/50 rounded-full blur-[2px] mt-1"></div>
+</div>
+<!-- Driver Info Card Float -->
+<div class="absolute bottom-4 left-4 right-4 md:left-auto md:right-4 md:w-80 bg-white dark:bg-[#1a120b] p-4 rounded-xl shadow-xl border border-gray-100 dark:border-border-dark flex items-center gap-4">
+<img alt="Portrait of delivery driver smiling" class="size-12 rounded-full object-cover border-2 border-primary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS2wK0_pT5dL3fmBxxD2hv6tDQg8zoKxMNtYonzj6xC3zxOtuDH5_yG_5b4vNwwNAgoSQxjWGdqfWLmvWz4oUvK-atYQ9TXSVM7G-46NtDayIGoLrJdow-GML-WSI1A_K3c-TykcjjT3-ZoGk_kAX5zcBi9S7lfAOssuQ1xjX_xeMI4OgwrjbWU_JlddYRo1f4WSc8M1EKkfeZVXcH33FifoXsES10QXiiJ4H6Z2yZu7NR-01gbGhHWfZl82TKdeySD9O4N-ndf7ZN"/>
+<div class="flex-1 min-w-0">
+<p class="text-sm text-gray-500 dark:text-text-secondary text-xs font-medium uppercase">Tài xế</p>
+<h4 class="font-bold dark:text-white truncate">Nguyễn Văn A</h4>
+<div class="flex items-center gap-1 text-primary text-xs">
+<span class="material-symbols-outlined text-[14px] fill-current">star</span>
+<span class="font-bold">4.9</span>
+</div>
+</div>
+<button class="size-10 rounded-full bg-green-600 text-white flex items-center justify-center hover:bg-green-700 transition-colors shadow-lg shadow-green-900/20">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+</div>
+<!-- Order Details Receipt -->
+<div class="bg-white dark:bg-card-dark rounded-xl border border-gray-100 dark:border-border-dark p-6">
+<div class="flex items-center gap-3 mb-6 pb-4 border-b border-gray-100 dark:border-border-dark border-dashed">
+<div class="bg-gray-100 dark:bg-border-dark p-2 rounded-lg">
+<span class="material-symbols-outlined text-[24px] dark:text-white">receipt</span>
+</div>
+<div>
+<h3 class="font-bold text-lg dark:text-white">Chi tiết đơn hàng</h3>
+<p class="text-sm text-gray-500 dark:text-text-secondary">Mã đơn: #CN-2023-8899</p>
+</div>
+</div>
+<div id="receipt-items-container" class="space-y-4">
+<!-- Các sản phẩm trong đơn hàng sẽ được JS chèn vào đây -->
+</div>
+<div class="mt-6 pt-4 border-t border-gray-100 dark:border-border-dark border-dashed space-y-2">
+<div class="flex justify-between text-sm">
+<span class="text-gray-500 dark:text-text-secondary">Tạm tính</span>
+<span class="dark:text-white font-medium">135.000đ</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-gray-500 dark:text-text-secondary">Phí giao hàng</span>
+<span class="dark:text-white font-medium">15.000đ</span>
+</div>
+<div id="receipt-discount-row" class="flex justify-between text-sm" style="display: none;">
+<span class="text-gray-500 dark:text-text-secondary">Giảm giá</span>
+<span class="text-green-500 font-medium">-10.000đ</span>
+</div>
+<div class="flex justify-between text-base pt-2">
+<span class="font-bold dark:text-white">Tổng cộng</span>
+<span class="font-bold text-primary text-xl">140.000đ</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Simple -->
+<footer class="border-t border-gray-200 dark:border-border-dark py-8 mt-8">
+<div class="max-w-7xl mx-auto px-4 text-center">
+<p class="text-sm text-gray-500 dark:text-text-secondary">© 2023 Cafe Night. All rights reserved.</p>
+</div>
+</footer>
+<script src="../js/app.js"></script>
+</body></html>

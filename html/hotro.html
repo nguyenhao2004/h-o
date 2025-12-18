@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trung tâm trợ giúp - Cafe Night</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100..900&amp;family=Noto+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ee8c2b",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+              "card-dark": "#332619",
+              "border-dark": "#674d32",
+              "text-secondary": "#c9ad92",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetic on dark theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #221910; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #674d32; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ee8c2b; 
+        }
+    </style>
+</head>
+<body class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden font-display">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-10 py-3 bg-background-dark">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">local_cafe</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Cafe Night</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="../index.html">Trang chủ</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="./lienhe.html">Liên hệ</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="./gioithieu.html">Giới thiệu</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="./khuyenmai.html">Khuyến mãi</a>
+</div>
+<div class="flex gap-2">
+
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<div class="px-4 md:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 p-4">
+<a class="text-text-secondary text-sm font-medium leading-normal hover:text-white transition-colors" href="#">Trang chủ</a>
+<span class="text-text-secondary text-sm font-medium leading-normal">/</span>
+<span class="text-white text-sm font-medium leading-normal">Trung tâm trợ giúp</span>
+</div>
+<!-- Hero Section with Search -->
+<div class="@container mb-8">
+<div class="p-4">
+<div class="relative flex min-h-[320px] flex-col gap-6 overflow-hidden rounded-xl items-center justify-center p-8 shadow-lg" data-alt="Dark coffee shop interior blurred background" style='background-image: linear-gradient(rgba(34, 25, 16, 0.7) 0%, rgba(34, 25, 16, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCU-htxKZmdn8B9KyQhhgL0cjkR4f1r0NLWfsVBG3rTv5QFC4LV6fBuCjAzrat3N3wyJiuzew3mppDUpkUsy0yKrQMpwF9uvZIn9tSP8qfNvryWFGXyHHBCcUOFFP2GbxFiQwx6uSm4Pophfv3SCvoyyBmTYsPoDLiSsRWzXwNHYiU47Z0sdt96WZ4YP9NJW3jZwYqRAxwy3o6WjnkW5y5VVFdX0UopBtvB2yklj98YIZOxBWDBJgmVr3a22jaMO50jxTfGrUBOj3c5"); background-size: cover; background-position: center;'>
+<div class="flex flex-col gap-3 text-center z-10">
+<h1 class="text-white text-3xl font-black leading-tight tracking-[-0.033em] md:text-5xl">
+                                    Chúng tôi có thể giúp gì cho bạn?
+                                </h1>
+<p class="text-text-secondary text-sm font-normal leading-normal md:text-lg">
+                                    Xin chào, Trung tâm trợ giúp Cafe Night sẵn sàng hỗ trợ 24/7.
+                                </p>
+</div>
+<!-- Search Bar -->
+<label class="flex flex-col w-full max-w-[560px] h-14 md:h-16 z-10 mt-4 group">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-2xl transition-transform transform group-focus-within:scale-[1.02]">
+<div class="text-text-secondary flex border border-border-dark bg-card-dark items-center justify-center pl-[20px] rounded-l-xl border-r-0">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input id="faq-search-input" class="flex w-full min-w-0 flex-1 resize-none overflow-hidden text-white focus:outline-0 focus:ring-0 border border-border-dark bg-card-dark focus:border-border-dark h-full placeholder:text-text-secondary/60 px-[15px] rounded-r-none border-r-0 pr-2 rounded-l-none border-l-0 pl-3 text-base font-normal leading-normal" placeholder="Nhập từ khóa (ví dụ: hoàn tiền, đổi món...)" value=""/>
+<div class="flex items-center justify-center rounded-r-xl border-l-0 border border-border-dark bg-card-dark pr-[7px]">
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-5 md:h-12 bg-primary text-[#221a11] text-base font-bold leading-normal tracking-[0.015em] hover:brightness-110 transition-all">
+<span class="truncate">Tìm kiếm</span>
+</button>
+</div>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Topic Grid -->
+<div class="flex flex-col gap-4 px-4 pb-8">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-2">Chủ đề hỗ trợ</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4" id="topic-cards">
+<!-- Card 1 -->
+<div data-filter="dat-hang" class="group flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-6 items-center text-center cursor-pointer hover:bg-[#3d2e1f] transition-all hover:border-primary/50 hover:shadow-[0_0_15px_rgba(238,140,43,0.15)]">
+<div class="w-14 h-14 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">shopping_bag</span>
+</div>
+<h3 class="text-white text-lg font-bold leading-tight">Quản lý đơn hàng</h3>
+<p class="text-text-secondary text-sm">Theo dõi, hủy hoặc sửa đổi đơn hàng của bạn</p>
+</div>
+<!-- Card 2 -->
+<div data-filter="thanh-toan" class="group flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-6 items-center text-center cursor-pointer hover:bg-[#3d2e1f] transition-all hover:border-primary/50 hover:shadow-[0_0_15px_rgba(238,140,43,0.15)]">
+<div class="w-14 h-14 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">account_balance_wallet</span>
+</div>
+<h3 class="text-white text-lg font-bold leading-tight">Thanh toán &amp; Voucher</h3>
+<p class="text-text-secondary text-sm">Phương thức thanh toán và mã giảm giá</p>
+</div>
+<!-- Card 3 -->
+<div data-filter="giao-hang" class="group flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-6 items-center text-center cursor-pointer hover:bg-[#3d2e1f] transition-all hover:border-primary/50 hover:shadow-[0_0_15px_rgba(238,140,43,0.15)]">
+<div class="w-14 h-14 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">local_shipping</span>
+</div>
+<h3 class="text-white text-lg font-bold leading-tight">Giao hàng</h3>
+<p class="text-text-secondary text-sm">Phí vận chuyển và thời gian giao dự kiến</p>
+</div>
+<!-- Card 4 -->
+<div data-filter="tai-khoan" class="group flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-6 items-center text-center cursor-pointer hover:bg-[#3d2e1f] transition-all hover:border-primary/50 hover:shadow-[0_0_15px_rgba(238,140,43,0.15)]">
+<div class="w-14 h-14 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">person</span>
+</div>
+<h3 class="text-white text-lg font-bold leading-tight">Tài khoản</h3>
+<p class="text-text-secondary text-sm">Cài đặt hồ sơ và bảo mật tài khoản</p>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="flex flex-col gap-6 px-4 py-8" id="faq-list">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Câu hỏi thường gặp</h2>
+<div class="flex flex-col gap-3">
+<!-- FAQ Item 1 -->
+<details data-category="dat-hang" class="group rounded-xl border border-border-dark bg-card-dark open:bg-[#2c2015] transition-colors faq-item">
+<summary class="flex cursor-pointer items-center justify-between p-5 text-white font-medium list-none">
+<span>Làm sao để thay đổi món sau khi đã đặt hàng?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-text-secondary text-sm leading-relaxed border-t border-border-dark/30 pt-4">
+                                Để đảm bảo tốc độ phục vụ, bạn chỉ có thể thay đổi món trong vòng 5 phút sau khi đặt hàng. Vui lòng vào mục "Đơn hàng của tôi", chọn đơn hàng cần sửa và nhấn nút "Chỉnh sửa". Nếu quá thời gian này, vui lòng liên hệ trực tiếp với bộ phận hỗ trợ.
+                            </div>
+</details>
+<!-- FAQ Item 2 -->
+<details data-category="giao-hang" class="group rounded-xl border border-border-dark bg-card-dark open:bg-[#2c2015] transition-colors faq-item">
+<summary class="flex cursor-pointer items-center justify-between p-5 text-white font-medium list-none">
+<span>Thời gian giao hàng dự kiến là bao lâu?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-text-secondary text-sm leading-relaxed border-t border-border-dark/30 pt-4">
+                                Thời gian giao hàng trung bình của Cafe Night là 30-45 phút tùy thuộc vào khoảng cách và tình hình giao thông. Bạn có thể theo dõi vị trí tài xế theo thời gian thực trong ứng dụng.
+                            </div>
+</details>
+<!-- FAQ Item 3 -->
+<details data-category="thanh-toan" class="group rounded-xl border border-border-dark bg-card-dark open:bg-[#2c2015] transition-colors faq-item">
+<summary class="flex cursor-pointer items-center justify-between p-5 text-white font-medium list-none">
+<span>Tôi có thể thanh toán bằng ví điện tử không?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-text-secondary text-sm leading-relaxed border-t border-border-dark/30 pt-4">
+                                Hiện tại Cafe Night hỗ trợ thanh toán qua thẻ tín dụng/ghi nợ (Visa, Mastercard), ví MoMo, ZaloPay và ShopeePay. Bạn cũng có thể chọn thanh toán tiền mặt khi nhận hàng (COD).
+                            </div>
+</details>
+<!-- FAQ Item 4 -->
+<details data-category="thanh-toan" class="group rounded-xl border border-border-dark bg-card-dark open:bg-[#2c2015] transition-colors faq-item">
+<summary class="flex cursor-pointer items-center justify-between p-5 text-white font-medium list-none">
+<span>Chính sách hoàn tiền của Cafe Night như thế nào?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-5 pb-5 text-text-secondary text-sm leading-relaxed border-t border-border-dark/30 pt-4">
+                                Chúng tôi sẽ hoàn tiền 100% nếu đơn hàng bị hủy do lỗi từ phía cửa hàng hoặc không giao được món. Tiền sẽ được hoàn về phương thức thanh toán ban đầu trong vòng 3-5 ngày làm việc.
+                            </div>
+</details>
+</div>
+<div id="no-results-message" class="text-center py-10 text-text-secondary hidden">
+    <p>Không tìm thấy câu hỏi nào phù hợp.</p>
+</div>
+</div>
+<!-- Contact Support Section -->
+<div class="px-4 py-10 mb-10">
+<div class="rounded-2xl bg-gradient-to-r from-[#2c2015] to-[#3a2a1b] border border-border-dark p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex flex-col gap-3 flex-1 text-center md:text-left">
+<h2 class="text-white text-2xl font-bold">Vẫn chưa tìm thấy câu trả lời?</h2>
+<p class="text-text-secondary">Đội ngũ hỗ trợ của chúng tôi luôn sẵn sàng lắng nghe bạn.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+<button id="chat-now-btn" class="flex flex-1 items-center justify-center gap-3 rounded-xl bg-primary px-6 py-3 text-[#221a11] font-bold hover:brightness-110 transition-all">
+<span class="material-symbols-outlined">chat</span>
+<span>Chat ngay</span>
+</button>
+<button id="call-now-btn" class="flex flex-1 items-center justify-center gap-3 rounded-xl border border-border-dark bg-card-dark px-6 py-3 text-white font-bold hover:bg-[#3d2e1f] transition-all">
+<span class="material-symbols-outlined">call</span>
+<span>Gọi 1900 xxxx</span>
+</button>
+<button id="email-now-btn" class="flex flex-1 items-center justify-center gap-3 rounded-xl border border-border-dark bg-card-dark px-6 py-3 text-white font-bold hover:bg-[#3d2e1f] transition-all">
+<span class="material-symbols-outlined">mail</span>
+<span>Gửi Email</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="fixed bottom-8 right-8 z-50">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-[#221a11] shadow-[0_4px_14px_0_rgba(238,140,43,0.39)] hover:scale-110 transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</button>
+</div>
+</div>
+<script src="../js/hotro.js"></script>
+</body></html>

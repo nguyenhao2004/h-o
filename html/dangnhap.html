@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cafe Night - Đăng nhập / Đăng ký</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white overflow-x-hidden flex flex-col min-h-screen">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e6e8eb] dark:border-b-[#483623] px-10 py-3 bg-white dark:bg-[#221a11]">
+<div class="flex items-center gap-4 text-[#111418] dark:text-white">
+<div class="size-8 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<a href="../index.html"><h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Cafe Night</h2>
+</a>
+</div>
+<div class="flex flex-1 justify-end gap-8 hidden md:flex">
+<div class="flex items-center gap-9">
+<a class="text-[#111418] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="../index.html">Trang chủ</a>
+<a class="text-[#111418] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="./lienhe.html">Liên hệ</a>
+<a class="text-[#111418] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="./gioithieu.html">Giới thiệu</a>
+<a class="text-[#111418] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="./khuyenmai.html">Khuyến mãi</a>
+<a class="text-[#111418] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="../index.html">Trang chủ</a>
+</div>
+
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden text-[#111418] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</header>
+<!-- Main Content -->
+<div class="flex flex-1 w-full relative">
+<!-- Split Layout Container -->
+<div class="flex flex-col lg:flex-row w-full h-full min-h-[calc(100vh-65px)]">
+<!-- Left Side: Decorative Image (Hidden on mobile) -->
+<div class="hidden lg:flex lg:w-1/2 relative bg-center bg-cover bg-no-repeat overflow-hidden" data-alt="Cozy dark cafe interior with warm lighting and bar stools" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLW0rWASjtt4N8rsWMcY2Kej3OWOEpqXGf1xRTupFFNClaHYaouIpAAaUtswh2S7aFRfuwGDXJZCg-SDUx563x1PnJwFRPZZikaY8E0oim-hzzlwq7tuY_mPOaG2hrxj-2VNFOfrhjh92R1hHbo8RydA_yT6tbu9WPWXU2O-Z0JN6vtkD1e9JNZ6r6Fnr8EYDnhexnlNmb4j-no_w2FsGfOQwlKdXFIc21MFFEzfmx4sFeyNCkQNkvlCJUPKPljiftBpdh2YE8r9Qf");'>
+<div class="absolute inset-0 bg-gradient-to-t from-[#221910] via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-10 left-10 p-6 max-w-lg">
+<h3 class="text-white text-3xl font-bold mb-2">Hương vị của đêm</h3>
+<p class="text-gray-300 text-lg">Thưởng thức không gian yên tĩnh và những ly cà phê đậm đà nhất thành phố.</p>
+</div>
+</div>
+<!-- Right Side: Forms -->
+<div class="flex flex-1 flex-col justify-center items-center px-4 py-8 bg-background-light dark:bg-background-dark w-full lg:w-1/2">
+<div class="w-full max-w-[480px] flex flex-col gap-6">
+<!-- Headline -->
+<div class="text-center mb-2">
+<h1 class="text-[#111418] dark:text-white tracking-light text-[32px] font-bold leading-tight">Chào mừng trở lại</h1>
+<p class="text-[#637588] dark:text-[#c9ad92] text-base font-normal mt-2">Nhập thông tin của bạn để tiếp tục</p>
+</div>
+<!-- Tabs -->
+<div class="w-full">
+<div class="flex border-b border-[#e6e8eb] dark:border-[#674d32] justify-between relative">
+<a id="login-tab" class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-[#111418] dark:text-white pb-[13px] pt-4 flex-1 cursor-pointer hover:bg-black/5 dark:hover:bg-white/5 transition-colors" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Đăng nhập</p>
+</a>
+<a id="register-tab" class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#637588] dark:text-[#c9ad92] pb-[13px] pt-4 flex-1 cursor-pointer hover:text-primary hover:border-b-primary/50 transition-all" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Đăng ký</p>
+</a>
+</div>
+</div>
+<!-- Login Form -->
+<div id="login-form-container">
+<form id="login-form" class="flex flex-col gap-4 mt-2">
+<!-- Email Field -->
+<label class="flex flex-col w-full">
+<p class="text-[#111418] dark:text-white text-base font-medium leading-normal pb-2">Email hoặc Tên đăng nhập</p>
+<input id="login-email" class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] h-14 placeholder:text-[#9dadb7] dark:placeholder:text-[#c9ad92] p-[15px] text-base font-normal leading-normal transition-shadow" placeholder="ví dụ: tenban@email.com" type="text" required/>
+</label>
+<!-- Password Field -->
+<label class="flex flex-col w-full">
+<div class="flex justify-between items-baseline pb-2">
+<p class="text-[#111418] dark:text-white text-base font-medium leading-normal">Mật khẩu</p>
+</div>
+<div class="relative flex w-full items-center rounded-xl">
+<input id="login-password" class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] h-14 placeholder:text-[#9dadb7] dark:placeholder:text-[#c9ad92] p-[15px] pr-12 text-base font-normal leading-normal transition-shadow" placeholder="Nhập mật khẩu" type="password" required/>
+<button class="absolute right-0 top-0 bottom-0 px-4 text-[#637588] dark:text-[#c9ad92] hover:text-primary transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</label>
+<!-- Forgot Password Link -->
+<div class="flex justify-end">
+<a class="text-primary text-sm font-medium hover:underline" href="#">Quên mật khẩu?</a>
+</div>
+<!-- Submit Button -->
+<button type="submit" class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary hover:bg-primary/90 text-white text-base font-bold leading-normal tracking-[0.015em] transition-all shadow-lg shadow-primary/20 mt-2 truncate">
+<span class="truncate">Đăng nhập</span>
+</button>
+</form>
+</div>
+
+<!-- Register Form -->
+<div id="register-form-container" class="hidden">
+<form id="register-form" class="flex flex-col gap-4 mt-2">
+<!-- Name Field -->
+<label class="flex flex-col w-full">
+<p class="text-[#111418] dark:text-white text-base font-medium leading-normal pb-2">Họ và tên</p>
+<input id="register-name" class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] h-14 placeholder:text-[#9dadb7] dark:placeholder:text-[#c9ad92] p-[15px] text-base font-normal leading-normal transition-shadow" placeholder="ví dụ: Nguyễn Văn A" type="text" required/>
+</label>
+<!-- Email Field -->
+<label class="flex flex-col w-full">
+<p class="text-[#111418] dark:text-white text-base font-medium leading-normal pb-2">Email</p>
+<input id="register-email" class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] h-14 placeholder:text-[#9dadb7] dark:placeholder:text-[#c9ad92] p-[15px] text-base font-normal leading-normal transition-shadow" placeholder="ví dụ: tenban@email.com" type="email" required/>
+</label>
+<!-- Password Field -->
+<label class="flex flex-col w-full">
+<div class="flex justify-between items-baseline pb-2">
+<p class="text-[#111418] dark:text-white text-base font-medium leading-normal">Mật khẩu</p>
+</div>
+<div class="relative flex w-full items-center rounded-xl">
+<input id="register-password" class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] h-14 placeholder:text-[#9dadb7] dark:placeholder:text-[#c9ad92] p-[15px] pr-12 text-base font-normal leading-normal transition-shadow" placeholder="Nhập mật khẩu" type="password" required/>
+<button class="absolute right-0 top-0 bottom-0 px-4 text-[#637588] dark:text-[#c9ad92] hover:text-primary transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</label>
+<!-- Confirm Password Field -->
+<label class="flex flex-col w-full">
+<div class="flex justify-between items-baseline pb-2">
+<p class="text-[#111418] dark:text-white text-base font-medium leading-normal">Xác nhận mật khẩu</p>
+</div>
+<div class="relative flex w-full items-center rounded-xl">
+<input id="register-confirm-password" class="form-input flex w-full min-w-0 resize-none overflow-hidden rounded-xl text-[#111418] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] h-14 placeholder:text-[#9dadb7] dark:placeholder:text-[#c9ad92] p-[15px] pr-12 text-base font-normal leading-normal transition-shadow" placeholder="Nhập lại mật khẩu" type="password" required/>
+<button class="absolute right-0 top-0 bottom-0 px-4 text-[#637588] dark:text-[#c9ad92] hover:text-primary transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</label>
+<!-- Submit Button -->
+<button type="submit" class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary hover:bg-primary/90 text-white text-base font-bold leading-normal tracking-[0.015em] transition-all shadow-lg shadow-primary/20 mt-2 truncate">
+<span class="truncate">Đăng ký</span>
+</button>
+</form>
+</div>
+<!-- Divider -->
+<div class="flex items-center gap-4 py-2">
+<div class="h-px flex-1 bg-[#dce0e5] dark:bg-[#483623]"></div>
+<p class="text-[#637588] dark:text-[#c9ad92] text-sm font-medium">Hoặc tiếp tục với</p>
+<div class="h-px flex-1 bg-[#dce0e5] dark:bg-[#483623]"></div>
+</div>
+<!-- Social Login -->
+<div class="flex gap-4">
+<button class="flex flex-1 items-center justify-center gap-3 h-12 rounded-xl border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] hover:bg-gray-50 dark:hover:bg-[#483623] transition-colors">
+<img alt="Google Logo" class="w-6 h-6" data-alt="Google logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-oR3ETAxQ6Vuu_rpxHSeciW4_efqGlgogi83lQHesxGBotUhy3z84VmjsIgKHPmaRIHfVWSBhZPq7aDtRKAwg7CyU1gM78opRGpY8NCg0CjEmzbIDf2TU_8Ml1iC_RQaMC2uR2LYIaLLCo2cfa1iFpDTob_R--TkT6Ckp--J1DHzVLx36kV-dqFx1Jlwx-5d2F3Le84bIG7At_s3B4Kb_g4eCOFYg4stdbP5HnD9KDbttKlzP-tgAvOB3Vs2S5w54oMKrwvSjOdBo"/>
+<span class="text-[#111418] dark:text-white text-sm font-bold">Google</span>
+</button>
+<button class="flex flex-1 items-center justify-center gap-3 h-12 rounded-xl border border-[#dce0e5] dark:border-[#674d32] bg-white dark:bg-[#332619] hover:bg-gray-50 dark:hover:bg-[#483623] transition-colors">
+<img alt="Facebook Logo" class="w-6 h-6" data-alt="Facebook logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI28NFe7mqf0RH41AgMNslH9qNa0NiQnixqa5qRF2lChE45dCzzi46ox5_nnz8a73YAZZNNMcanfMnKfVg_c-MimAugJIL_sKWBEiejhuMTAmJFDRiXRYXi1RmkWmXzWPsvKR5vhvD0OvE-Xp558f7YtV8EZKf1He_j-2ZS0oL94CG7vH_eQi8ke0r06-0r-RbB9om53NDjUsCDRDUT1uyW2plzZ1mJqDT6ww6tQ3UB2FEi2mDJ3L32iNQ1hKjRLHx9A5nExf-m__k"/>
+<span class="text-[#111418] dark:text-white text-sm font-bold">Facebook</span>
+</button>
+</div>
+<!-- Mobile Register Prompt (Visual only) -->
+<div class="text-center mt-4">
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="../js/dangnhap.js"></script>
+</html>

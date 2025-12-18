@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Xác nhận đơn hàng - Cafe Night</title>
+<!-- Google Fonts: Be Vietnam Pro & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ee8c2b",
+              "background-light": "#f8f7f6",
+              "background-dark": "#221910",
+              "surface-dark": "#2e2318",
+              "border-dark": "#483623",
+              "text-secondary": "#c9ad92"
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.5rem", 
+              "lg": "1rem", 
+              "xl": "1.5rem", 
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetic in dark mode */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #221a11;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #483623;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ee8c2b;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-[#221a11] text-[#221a11] dark:text-white font-display overflow-x-hidden min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<div class="w-full bg-[#221a11] dark border-b border-[#483623]">
+<div class="px-4 md:px-10 lg:px-40 flex justify-center py-3">
+<div class="flex max-w-[960px] flex-1 items-center justify-between">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-white cursor-pointer">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-3xl">local_cafe</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Cafe Night</h2>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="../index.html">Trang chủ</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="./lienhe.html">Liên hệ</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="./gioithieu.html">Giới thiệu</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="./khuyenmai.html">Khuyến mãi</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8 items-center">
+
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-1 w-full flex flex-col items-center py-6 md:py-10 px-4 md:px-10 lg:px-40">
+<div class="w-full max-w-[960px] flex flex-col gap-8">
+<!-- Hero Section: Success Message -->
+<div class="@container bg-[#2e2318] rounded-2xl overflow-hidden shadow-lg border border-[#483623]">
+<div class="flex flex-col md:flex-row">
+<!-- Image Side -->
+<div class="w-full md:w-1/3 aspect-video md:aspect-auto bg-cover bg-center min-h-[200px]" data-alt="A warm, cozy cafe setting with steaming coffee cup on a wooden table, dark aesthetic" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPKLUUQtRUkCb9WcGsm0Ksjt9oJySc3cwJArXNpHGX-uD5YBji8tqZ-bzVW6cmI9NA_iri0jNaU5u4yB9-tqyjBy0zk1QaSbUza-PJg443z_HFdDWlhKTiIMrSPtqzpCPSyzEYYwfcY5v0Ok7eddx34yPFVH4225D_mmbAuNz1oDeDtMPyRl-75qHo1aEkxc8xmYeRDpE5flXYYBQ8Maa0sT_6aOT9sEYXElioinUGQFTkbmA2SXoPzOOrreX_MEHYaOHxorfSIlRA");'>
+</div>
+<!-- Content Side -->
+<div class="flex-1 flex flex-col justify-center p-6 md:p-10 gap-4">
+<div class="flex items-center gap-3 text-green-500 mb-2">
+<span class="material-symbols-outlined text-3xl">check_circle</span>
+<span class="text-sm font-bold uppercase tracking-wider text-green-500">Đặt hàng thành công</span>
+</div>
+<h1 id="customer-greeting" class="text-white text-3xl md:text-4xl font-black leading-tight tracking-[-0.02em]">
+                            Chào, <span id="order-customer-name">...</span>!
+                        </h1>
+<p id="order-confirmation-message" class="text-[#c9ad92] text-base leading-relaxed">
+                            Mã đơn hàng: <span id="order-id" class="text-primary font-bold">...</span>. Đơn hàng của bạn đã được xác nhận.
+                        </p>
+<div class="flex flex-wrap gap-4 mt-2">
+<a href="./theodoi.html"><button class="flex items-center justify-center h-12 px-6 rounded-xl bg-primary hover:bg-[#ff9e3d] text-[#221a11] text-base font-bold transition-colors">
+                                Theo dõi đơn hàng
+                            </button></a>
+<a href="../index.html"><button class="flex items-center justify-center h-12 px-6 rounded-xl bg-[#483623] hover:bg-[#5a442c] text-white text-base font-bold transition-colors">
+                                Quay lại trang chủ
+                            </button></a>
+</div>
+</div>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="bg-[#2e2318] rounded-2xl p-6 md:p-8 border border-[#483623]">
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-end mb-2">
+<div id="order-status-header">
+<p class="text-white text-lg font-bold mb-1">Trạng thái đơn hàng</p>
+<p class="text-[#c9ad92] text-sm">Dự kiến giao hàng: <span class="text-white font-medium">30 - 45 phút</span></p>
+</div>
+<p id="order-status-text" class="text-xs font-medium px-2.5 py-0.5 rounded-full text-primary bg-primary/10">Đang xử lý</p>
+</div>
+<!-- Progress Visualization -->
+<div class="relative pt-2">
+<div class="overflow-hidden h-2 mb-4 text-xs flex rounded bg-[#483623]">
+<div class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-primary transition-all duration-500" style="width: 40%"></div>
+</div>
+<div class="flex justify-between text-xs md:text-sm text-[#c9ad92] font-medium">
+<div class="text-primary">Đã xác nhận</div>
+<div class="text-primary">Đang chuẩn bị</div>
+<div class="">Đang giao hàng</div>
+<div class="">Hoàn tất</div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Column: Order Items (2/3 width on large screens) -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<h2 class="text-white text-2xl font-bold px-1">Chi tiết đơn hàng</h2>
+<div id="order-items-list" class="space-y-4">
+<!-- JS sẽ chèn các sản phẩm vào đây -->
+</div>
+<!-- Order Totals -->
+<div class="bg-[#2e2318] p-6 rounded-xl border border-[#483623] flex flex-col gap-3">
+<div class="flex justify-between items-center text-[#c9ad92] text-sm">
+<span>Tạm tính</span>
+<span id="summary-subtotal" class="font-medium text-white">0đ</span>
+</div>
+<div class="flex justify-between items-center text-[#c9ad92] text-sm">
+<span>Phí giao hàng</span>
+<span id="summary-shipping" class="font-medium text-white">0đ</span>
+</div>
+<div class="flex justify-between items-center text-[#c9ad92] text-sm pb-4 border-b border-[#483623]">
+<span>Mã giảm giá (WELCOME)</span>
+<span id="summary-discount" class="font-medium text-green-500">-0đ</span>
+</div>
+<div class="flex justify-between items-center pt-2">
+<span class="text-white text-lg font-bold">Tổng cộng</span>
+<span id="summary-total" class="text-primary text-2xl font-black">0đ</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Information (1/3 width) -->
+<div class="flex flex-col gap-6">
+<h2 class="text-white text-2xl font-bold px-1 lg:invisible lg:h-0">Thông tin</h2> <!-- Hidden header on desktop for alignment, visible on mobile -->
+<!-- Delivery Info -->
+<div class="bg-[#2e2318] p-6 rounded-xl border border-[#483623] flex flex-col gap-4 h-fit">
+<div class="flex items-center gap-3 border-b border-[#483623] pb-4">
+<div class="size-10 rounded-full bg-[#483623] flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<h3 class="text-white text-lg font-bold">Giao hàng đến</h3>
+</div>
+<div class="flex flex-col gap-1 text-sm">
+<p id="shipping-name" class="text-white font-bold text-base">...</p>
+<p id="shipping-phone" class="text-[#c9ad92]">...</p>
+<p id="shipping-address" class="text-[#c9ad92] leading-relaxed mt-1">...</p>
+</div>
+<!-- Mini Map Placeholder -->
+<div class="w-full h-32 rounded-lg bg-[#221a11] mt-2 bg-cover bg-center opacity-70" data-alt="Map view showing delivery location in District 1" data-location="Ho Chi Minh City" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYsez-Ojw6iHzIw1r9P3wjy3MjOWxxnjyth_IpBAkuVTMCkUxtYlv6YnJDVUOL6LMQjEc1W_Y6j4jzZgzfkEM9k1wZnpDmhRpAPMHDLqcFrvL3oLOZb3oBJG9sxG3pgQcl491OFvJQX0DvE7DO4AZ4d-Z8wR4rCEI0I1arAR9hgObx7FN-GwbPceQ__ANSRiTfe-BitQwGsZmuctZoXleO6C9n2g3tSDyJTJXJNf0_5QJMmr3ul0xOo7lYry5uprsoxfVq0i5iRl6Q");'>
+</div>
+</div>
+<!-- Payment Info -->
+<div class="bg-[#2e2318] p-6 rounded-xl border border-[#483623] flex flex-col gap-4 h-fit">
+<div class="flex items-center gap-3 border-b border-[#483623] pb-4">
+<div class="size-10 rounded-full bg-[#483623] flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h3 class="text-white text-lg font-bold">Thanh toán</h3>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="text-[#c9ad92] text-sm">Phương thức</span>
+<span id="payment-method-text" class="text-white text-sm font-medium">...</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[#c9ad92] text-sm">Trạng thái</span>
+<span id="payment-status-text" class="text-green-500 bg-green-500/10 px-2 py-1 rounded text-xs font-bold uppercase">...</span>
+</div>
+<div id="payment-transaction-info" class="flex justify-between items-center">
+<span class="text-[#c9ad92] text-sm">Mã giao dịch</span>
+<span class="text-white text-sm font-mono">...</span>
+</div>
+</div>
+</div>
+<!-- Support Info -->
+<div class="bg-[#2e2318]/50 p-4 rounded-xl border border-[#483623]/50 flex items-center gap-4">
+<div class="size-8 rounded-full bg-[#483623] flex items-center justify-center text-[#c9ad92] shrink-0">
+<span class="material-symbols-outlined text-lg">support_agent</span>
+</div>
+<div class="flex flex-col">
+<span class="text-white text-sm font-medium">Cần hỗ trợ?</span>
+<a class="text-primary text-xs hover:underline" href="./lienhe.html">Liên hệ CSKH</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Simple Footer -->
+<footer class="w-full bg-[#221a11] border-t border-[#483623] py-8 mt-10">
+<div class="px-4 md:px-10 lg:px-40 flex justify-center">
+<div class="max-w-[960px] w-full flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2 text-[#c9ad92]">
+<span class="text-sm">© 2023 Cafe Night. All rights reserved.</span>
+</div>
+<div class="flex gap-6">
+<a class="text-[#c9ad92] hover:text-white transition-colors" href="#">
+<span class="sr-only">Facebook</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<a class="text-[#c9ad92] hover:text-white transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06h.63zm1.673 5.378c-.846 0-1.54.694-1.54 1.54 0 .846.694 1.54 1.54 1.54.846 0 1.54-.694 1.54-1.54 0-.846-.694-1.54-1.54-1.54zM12 8.421a3.579 3.579 0 100 7.158 3.579 3.579 0 000-7.158z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="../js/app.js"></script>
+</body></html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Giỏ hàng - Cafe Night</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "card-dark": "#2C2219",
+                        "border-dark": "#483623",
+                        "text-secondary": "#c9ad92"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #221910; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #483623; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ee8c2b; 
+        }
+        input[type=number]::-webkit-inner-spin-button, 
+        input[type=number]::-webkit-outer-spin-button { 
+            -webkit-appearance: none; 
+            margin: 0; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white overflow-x-hidden min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark bg-background-dark/95 backdrop-blur-md px-4 sm:px-10 py-3 shadow-md">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-primary">
+    <a href="../index.html"><span class="material-symbols-outlined text-[32px]">local_cafe</span>
+</a>
+</div>
+<a href="../index.html"><h2 class="text-white text-xl font-bold leading-tight tracking-tight">Cafe Night</h2>
+</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-primary hover:bg-primary/90 text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-4 transition-colors">
+<a href="./canhan.html"><span class="material-symbols-outlined text-[20px]">person</span>
+</a>
+    <a href="./canhan.html"><span class="hidden sm:inline">Tài khoản</span>
+</a>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="layout-container flex grow flex-col w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 mb-8">
+<a class="text-text-secondary hover:text-primary transition-colors text-base font-medium leading-normal flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[18px]">home</span>
+                Trang chủ
+            </a>
+<span class="text-text-secondary text-base font-medium leading-normal">/</span>
+<span class="text-white text-base font-medium leading-normal">Giỏ hàng</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left Column: Cart Items -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between items-end gap-3 pb-4 border-b border-border-dark">
+<p class="text-white text-3xl md:text-4xl font-black leading-tight tracking-[-0.033em]">Giỏ hàng của bạn <span id="cart-item-count" class="text-2xl font-medium text-text-secondary ml-2">(0 món)</span></p>
+</div>
+<!-- Cart Items Container -->
+<div id="cart-items-container" class="flex flex-col gap-6">
+<!-- Các sản phẩm trong giỏ hàng sẽ được JS chèn vào đây -->
+<!-- Ví dụ về giỏ hàng trống -->
+<!-- 
+                    <div class="text-center py-16 bg-card-dark rounded-xl">
+                        <span class="material-symbols-outlined text-6xl text-text-secondary/50">shopping_cart_off</span>
+                        <p class="mt-4 text-xl font-bold text-white">Giỏ hàng của bạn đang trống</p>
+                        <p class="text-text-secondary mt-2">Hãy thêm vài món ngon để thưởng thức nhé!</p>
+                    </div> 
+                    -->
+</div>
+<!-- Recommendations -->
+<div class="mt-8">
+<h3 class="text-white text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+                        Có thể bạn sẽ thích
+                    </h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Recommendation Item 1 -->
+<div class="bg-card-dark rounded-xl p-3 hover:bg-border-dark/50 transition-colors cursor-pointer group">
+<div class="aspect-square rounded-lg bg-cover bg-center mb-3 relative overflow-hidden" data-alt="French Croissant pastry" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuflRZnPvNyOxk7u8AliS1uU1PRCrCTdJw82rIeaBdLqRjawQfD95pDWsW7aFRGaYSxG2rbU_21Coowg6RdyHV4iRvpSpp7lLZMMO5gweIcNzesubT40j5_fxSFKrXQxpB1xjVcS558DDTmEgZd3nkHZAPRxk_qP0omw2TSvfufKpe-uGUOPkgtlbQS11rGvJijHeRaYTtC3ZzBmxYBnRaDFZTQ2hPQg_GlMe2lEDtqW14KT4hjpbLZYjznudHq-4YujjfFoXi1HRf");'>
+<button class="absolute bottom-2 right-2 bg-primary text-white p-1 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-all transform translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<p class="text-white font-medium truncate">Bánh Croissant</p>
+<p class="text-primary text-sm font-bold">25.000đ</p>
+</div>
+<!-- Recommendation Item 2 -->
+<div class="bg-card-dark rounded-xl p-3 hover:bg-border-dark/50 transition-colors cursor-pointer group">
+<div class="aspect-square rounded-lg bg-cover bg-center mb-3 relative overflow-hidden" data-alt="Matcha Green Tea Latte" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDN48fmLnQirSuiJOnWAcxAh5-ByqoFiHLb5VVbhxurpvTlADYpIxH1IJjksI_-wk-S_nIBspcmyzrsRMZezyvcmFV5cVjRua-K62cJR3HD0fY-9dTvKBaysLAX-WWyIaj4jd01C78V8pb1jN6rFCo4VYi5EszxKBvA1P4RrEdAuPEz_MKaVUdpg2VEVO6DWOg16Kil_30jamIZDMCuc10P_53ORoQCtpnwtY9hU-_SlaI-sPsF79zIoajcYvy8-TKu3Fk8Dg8Wk1Hg");'>
+<button class="absolute bottom-2 right-2 bg-primary text-white p-1 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-all transform translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<p class="text-white font-medium truncate">Matcha Latte</p>
+<p class="text-primary text-sm font-bold">45.000đ</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Summary (Sticky) -->
+<div class="lg:col-span-4 lg:sticky lg:top-24">
+<div class="bg-card-dark rounded-xl p-6 border border-border-dark shadow-xl">
+<h3 class="text-white text-xl font-bold mb-6">Tổng đơn hàng</h3>
+<div class="flex flex-col gap-4 mb-6 border-b border-border-dark pb-6">
+<div class="flex justify-between items-center text-text-secondary" id="subtotal-container">
+<span>Tạm tính</span>
+<span id="subtotal-price" class="font-medium text-white">0đ</span>
+</div>
+<div class="flex justify-between items-center text-text-secondary">
+<span>Phí vận chuyển</span>
+<span id="shipping-fee" class="font-medium text-white">15.000đ</span>
+</div>
+<div class="flex justify-between items-center text-text-secondary" id="discount-container">
+<span>Giảm giá</span>
+<span id="discount-price" class="font-medium text-green-400">-0đ</span>
+</div>
+</div>
+<!-- Discount Code -->
+<div class="mb-6">
+<label class="text-sm font-medium text-text-secondary mb-2 block">Mã ưu đãi</label>
+<div class="flex gap-2">
+<div class="relative flex-1">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-text-secondary text-[20px]">sell</span>
+</div>
+<input class="w-full bg-background-dark border border-border-dark rounded-lg py-2.5 pl-10 pr-3 text-white placeholder-text-secondary/50 focus:ring-1 focus:ring-primary focus:border-primary text-sm" placeholder="Nhập mã" type="text"/>
+</div>
+<button class="px-4 py-2 bg-border-dark hover:bg-white/10 text-white rounded-lg font-medium text-sm transition-colors">
+                                Áp dụng
+                            </button>
+</div>
+</div>
+<div class="flex justify-between items-end mb-8">
+<span class="text-text-secondary font-medium">Tổng cộng</span>
+<div class="text-right" id="total-container">
+<p id="total-price" class="text-3xl font-black text-primary leading-none">0đ</p>
+<p class="text-xs text-text-secondary mt-1">(Đã bao gồm VAT)</p>
+</div>
+</div>
+<a href="./thanhtoan.html"><button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all hover:scale-[1.02]">
+                        Tiếp tục thanh toán
+                        <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button></a>
+<a href="../index.html"><button class="w-full mt-3 text-text-secondary hover:text-white text-sm font-medium py-2 flex items-center justify-center gap-1 transition-colors">
+                        Tiếp tục mua sắm
+                    </button></a>
+</div>
+<!-- Security/Trust Badges (Optional but nice for Checkout context) -->
+<div class="mt-6 flex justify-center gap-4 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="h-6 w-10 bg-white/10 rounded"></div>
+<div class="h-6 w-10 bg-white/10 rounded"></div>
+<div class="h-6 w-10 bg-white/10 rounded"></div>
+</div>
+</div>
+</div>
+</main>
+<div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2"></div>
+<script src="../js/app.js"></script>
+</body></html>

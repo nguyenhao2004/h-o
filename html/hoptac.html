@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Liên hệ hợp tác - Cafe Night</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "surface-dark": "#2c2219",
+                        "border-dark": "#483623",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 1,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white overflow-x-hidden antialiased">
+<div class="relative flex flex-col min-h-screen w-full">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-background-dark/95 backdrop-blur-sm border-b border-border-dark px-4 md:px-10 py-3">
+<div class="flex items-center justify-between mx-auto max-w-[1280px]">
+<div class="flex items-center gap-4 text-white cursor-pointer">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">local_cafe</span>
+</div>
+<h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Cafe Night</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-end gap-8 items-center">
+<nav class="flex items-center gap-9">
+<a class="text-white/80 hover:text-primary text-sm font-medium transition-colors" href="../index.html">Trang chủ</a>
+<a class="text-white/80 hover:text-primary text-sm font-medium transition-colors" href="./cauchuyen.html">Câu chuyện</a>
+<a class="text-white/80 hover:text-primary text-sm font-medium transition-colors" href="./khuyenmai.html">Khuyến mãi</a>
+<a class="text-primary text-sm font-bold transition-colors border-b-2 border-primary pb-0.5" href="#">Liên hệ hợp tác</a>
+</nav>
+</div>
+<button class="lg:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="relative flex min-h-[520px] flex-col items-center justify-center p-4">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat" data-alt="Blurred background of a cozy dark cafe interior with warm lighting" style='background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(34, 25, 16, 1)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjB6W3DIPq91euHqZ5qbxo7zKpa60zjtzecHzlBW8HaWNJt78jWC1voVM4mJzTE5jQqtxfegdhLKrNIb7i3b8hrNq-TxFB-jsOUdL3w9V3o2WLOev661Ug39gaNXtrS0XNRHLT8fh-w3hkVEw33-7DQ3wYwm5aYcKYaugQaxE_74g9GhfNVYoti80p7bcBXtfcCnEB8JbDAr7ZSRA5g8_Fl4x16q00OieqaTb6-xCKOxKFiycYxzfcn0qOW6EvtrsJtEqE1yB68yY2");'>
+</div>
+<div class="relative z-10 flex flex-col gap-6 text-center max-w-[800px] px-4">
+<h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em]">
+                    Hợp tác cùng <span class="text-primary">Cafe Night</span>
+</h1>
+<h2 class="text-white/90 text-lg md:text-xl font-normal leading-relaxed max-w-[640px] mx-auto">
+                    Chúng tôi tin rằng sự hợp tác bền vững là chìa khóa của thành công. Hãy cùng nhau xây dựng giá trị và mang lại trải nghiệm tuyệt vời nhất cho khách hàng.
+                </h2>
+<div class="flex flex-col sm:flex-row gap-4 justify-center mt-4">
+<a class="flex items-center justify-center rounded-xl h-12 px-8 bg-primary text-background-dark text-base font-bold hover:bg-orange-500 transition-colors" href="#contact-form">
+                        Liên hệ ngay
+                    </a>
+<a class="flex items-center justify-center rounded-xl h-12 px-8 bg-white/10 backdrop-blur-md text-white border border-white/20 text-base font-bold hover:bg-white/20 transition-colors" href="#partnership-types">
+                        Xem hình thức hợp tác
+                    </a>
+</div>
+</div>
+</div>
+<div class="layout-container flex grow flex-col w-full max-w-[1280px] mx-auto px-4 md:px-10 lg:px-20 py-12">
+<!-- Benefits Section (Why Partner?) -->
+<div class="flex flex-col gap-12 mb-20">
+<div class="flex flex-col gap-4 text-center">
+<h2 class="text-white text-3xl md:text-4xl font-bold">Lợi ích khi hợp tác</h2>
+<p class="text-white/60 text-base max-w-2xl mx-auto">Cafe Night cam kết mang lại những giá trị thiết thực cho đối tác thông qua mạng lưới khách hàng rộng lớn và uy tín thương hiệu.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-dark border border-border-dark p-6 rounded-2xl flex flex-col gap-4 hover:border-primary/50 transition-colors">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<h3 class="text-xl font-bold text-white">Tăng trưởng doanh thu</h3>
+<p class="text-white/60">Tiếp cận lượng khách hàng trung thành của Cafe Night, mở rộng thị trường và tối ưu hóa lợi nhuận.</p>
+</div>
+<div class="bg-surface-dark border border-border-dark p-6 rounded-2xl flex flex-col gap-4 hover:border-primary/50 transition-colors">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined">branding_watermark</span>
+</div>
+<h3 class="text-xl font-bold text-white">Nâng tầm thương hiệu</h3>
+<p class="text-white/60">Đồng hành cùng thương hiệu F&amp;B uy tín, chuyên nghiệp với phong cách thiết kế và phục vụ đẳng cấp.</p>
+</div>
+<div class="bg-surface-dark border border-border-dark p-6 rounded-2xl flex flex-col gap-4 hover:border-primary/50 transition-colors">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined">handshake</span>
+</div>
+<h3 class="text-xl font-bold text-white">Hỗ trợ toàn diện</h3>
+<p class="text-white/60">Được hỗ trợ về marketing, vận hành và đào tạo nhân sự bài bản từ đội ngũ chuyên gia của chúng tôi.</p>
+</div>
+</div>
+</div>
+<!-- Partnership Types Section -->
+<div class="flex flex-col gap-10 mb-20" id="partnership-types">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+<div class="flex flex-col gap-2">
+<h2 class="text-white text-3xl md:text-4xl font-bold">Lĩnh vực hợp tác</h2>
+<p class="text-white/60 text-base">Các hình thức hợp tác đa dạng phù hợp với nhiều mô hình kinh doanh.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-4 p-4 rounded-2xl bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl overflow-hidden relative" data-alt="Close up of high quality coffee beans being roasted" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBI_xAhPp_G81ugK1DT0FyqO7r9dzbrN-Lr9vcV7TOLTSmOEgFwmc594orEKr4iC_7xVg6l5pUhvl_u4n0y4Oi-hI-gCMkXmn21MlZ4IVhV0VeqGxLS_jhalvDEN3Vn_L9i2knboKV6qiDy-SmoneXUsNy98eeUGUeRoHzc0XvpGYSbZu4foVKLLpvBgT8Tx9SS8HU0-CNOk3pyBT_s3D7BgvowzuyV4oRoT-1n7BoxdQ9YUs8f2xddcXTRL5NsOb0bggQlhMrI7c5X");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="flex flex-col gap-2 px-2 pb-2">
+<h3 class="text-white text-xl font-bold">Cung ứng nguyên liệu</h3>
+<p class="text-white/60 text-sm">Hợp tác với các nhà cung cấp nông sản, cà phê hạt, sữa và nguyên liệu pha chế chất lượng cao.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-4 p-4 rounded-2xl bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl overflow-hidden relative" data-alt="A brightly lit workshop space inside a cafe with people talking" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-ZbA_-735V7jR7xbt8JBd6xtgRRk0ILY7duL2gSDNSFNLH9q7Vlfjqz4W5c7kOgmvzfmfLPYbyqGa75bd-x6PxMRH6uY_23o3UE77OBVk3k-1jH5w7ugfXGdAwCYZEjbqkRuLNEooaf719BE9nzMs2RzqluwD9NoqQfNVDIbPIDSS1Z_qF-1-UVKvlhZIRsaFNj0v-_53xVnedT7_kAI5K5HRyp-Z-F0HI0HTqln7kWC3cONV_aMNQ7PHnnzDFrStGKVXLE5-dXSX");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="flex flex-col gap-2 px-2 pb-2">
+<h3 class="text-white text-xl font-bold">Tổ chức sự kiện</h3>
+<p class="text-white/60 text-sm">Không gian lý tưởng cho các buổi workshop, họp mặt doanh nghiệp, đêm nhạc Acoustic.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-4 p-4 rounded-2xl bg-surface-dark border border-border-dark hover:border-primary transition-all duration-300">
+<div class="w-full aspect-video bg-cover bg-center rounded-xl overflow-hidden relative" data-alt="Two business people shaking hands over a cafe table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuByRJRMWcGXiwMsvnxSg9ywWyOsjU6AVBQOe-fXXGCuIrGah57FhDzDPsjsX5VdS5BiSREFyyzVWfcEaruPRh_FyCHV7EDQyBToDwsh-_zmPlyVYy4uKoYjM6dibZ2uwox7rt8K7eO8CxjP1SF2eFcyHdv34yDsEwfwdnWZVTx_PxHH-LICr71lsKqqEviGoKiDtxbQfG9Bi9ACEgqMGNq22lGWXOr2m5GMyttQULMrKdqcZJ9ns2XddQIE6l1eI2l9LTWuN5dxx8Hu");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+</div>
+<div class="flex flex-col gap-2 px-2 pb-2">
+<h3 class="text-white text-xl font-bold">Nhượng quyền thương hiệu</h3>
+<p class="text-white/60 text-sm">Mở rộng chuỗi cửa hàng Cafe Night tại địa phương của bạn với mô hình chuẩn hóa.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form Section -->
+<div class="scroll-mt-24" id="contact-form">
+<div class="bg-surface-dark border border-border-dark rounded-3xl overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-5">
+<!-- Sidebar Info -->
+<div class="lg:col-span-2 bg-[#1e160e] p-8 md:p-12 flex flex-col justify-between gap-10">
+<div>
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-6">Liên hệ trực tiếp</h2>
+<p class="text-white/60 mb-8">Hãy liên hệ với chúng tôi nếu bạn có bất kỳ câu hỏi nào. Đội ngũ Cafe Night luôn sẵn sàng hỗ trợ.</p>
+<div class="flex flex-col gap-6">
+<div class="flex items-start gap-4">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-sm text-white/50 font-medium">Hotline Hợp tác</p>
+<p class="text-lg text-white font-bold">0909 123 456</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-sm text-white/50 font-medium">Email</p>
+<p class="text-lg text-white font-bold">partners@cafenight.vn</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-sm text-white/50 font-medium">Văn phòng chính</p>
+<p class="text-base text-white">Tầng 12, Tòa nhà Bitexco, Quận 1, TP. Hồ Chí Minh</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Mini Map Image Placeholder -->
+<div class="rounded-xl overflow-hidden h-48 w-full bg-cover bg-center mt-auto border border-border-dark" data-alt="Map showing the location of Cafe Night headquarters in Ho Chi Minh City" data-location="Ho Chi Minh City" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKacGjs-NUCxfBpBpN0YHBYi-7awuoN_rmT1GayNgH8KcqEtbO_Yx1i1_PnaMgcieN0uE7vLpIwDKP-O5oFr8mj5-zbBaMsFz_-mWco_Oo1ATsXlr5G_xUQ7-f0g1X2Qk63IXJgVhEIJom1NtWnSaZ4emmFLvNR8ststIc4TXLm-E5xhqSGHhdVgb7usrw3oAZyD5C2FfiWQUfn4_O8u_tnAb3KU86WqvjNmPKuHI_hr2c09UJ_en8LNs5f4qsdJstKHilHtXTyLr0");'>
+</div>
+</div>
+<!-- Form -->
+<div class="lg:col-span-3 p-8 md:p-12">
+<h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Gửi thông tin hợp tác</h2>
+<p class="text-white/60 mb-8">Điền thông tin vào biểu mẫu bên dưới, chúng tôi sẽ liên hệ lại trong vòng 24h.</p>
+<form class="flex flex-col gap-5">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-white" for="company">Tên doanh nghiệp</label>
+<input class="h-12 w-full rounded-lg bg-background-dark border border-border-dark px-4 text-white placeholder-white/30 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="company" placeholder="Nhập tên công ty..." type="text" required/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-white" for="name">Người đại diện</label>
+<input class="h-12 w-full rounded-lg bg-background-dark border border-border-dark px-4 text-white placeholder-white/30 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="name" placeholder="Họ và tên..." type="text" required/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-white" for="email">Email liên hệ</label>
+<input class="h-12 w-full rounded-lg bg-background-dark border border-border-dark px-4 text-white placeholder-white/30 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="email" placeholder="example@domain.com" type="email" required/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-white" for="phone">Số điện thoại</label>
+<input class="h-12 w-full rounded-lg bg-background-dark border border-border-dark px-4 text-white placeholder-white/30 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="phone" placeholder="09xx xxx xxx" type="tel" required/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-white" for="type">Loại hình hợp tác mong muốn</label>
+<div class="relative">
+<select class="h-12 w-full rounded-lg bg-background-dark border border-border-dark px-4 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none cursor-pointer" id="type" required>
+<option disabled="" selected="" value="">Chọn loại hình hợp tác</option>
+<option value="supply">Cung ứng nguyên liệu</option>
+<option value="event">Tổ chức sự kiện</option>
+<option value="franchise">Nhượng quyền thương hiệu</option>
+<option value="other">Khác</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-white" for="message">Nội dung chi tiết</label>
+<textarea class="w-full rounded-lg bg-background-dark border border-border-dark p-4 text-white placeholder-white/30 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" id="message" placeholder="Mô tả ngắn gọn về đề xuất hợp tác của bạn..." rows="4"></textarea>
+</div>
+<button class="mt-2 h-12 w-full md:w-auto md:self-start md:px-10 rounded-xl bg-primary hover:bg-orange-500 text-background-dark font-bold text-base transition-colors flex items-center justify-center gap-2" type="submit">
+<span>Gửi yêu cầu</span>
+<span class="material-symbols-outlined text-lg">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Simple Footer -->
+<footer class="bg-surface-dark border-t border-border-dark py-8 px-4 md:px-10">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex items-center gap-2 text-white/40 text-sm">
+<span class="material-symbols-outlined text-lg">copyright</span>
+<span>2023 Cafe Night. All rights reserved.</span>
+</div>
+<div class="flex gap-6">
+<a class="text-white/40 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-white/40 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+</footer>
+</div>
+<script src="../js/hoptac.js"></script>
+</body></html>

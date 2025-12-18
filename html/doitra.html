@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chính sách đổi trả - Cafe Night</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "surface-dark": "#2e2318",
+                        "text-secondary": "#c9ad92",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#483623] bg-background-dark/95 backdrop-blur-sm px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-white cursor-pointer">
+<div class="size-8 text-primary">
+<svg class="h-full w-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<a href="../index.html"><h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Cafe Night</h2>
+</a>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-text-secondary hover:text-white transition-colors text-sm font-medium leading-normal" href="../index.html">Trang chủ</a>
+<a class="text-text-secondary hover:text-white transition-colors text-sm font-medium leading-normal" href="./lienhe.html">Liên hệ</a>
+<a class="text-text-secondary hover:text-white transition-colors text-sm font-medium leading-normal" href="./gioithieu.html">Giới thiệu</a>
+<a class="text-text-secondary hover:text-white transition-colors text-sm font-medium leading-normal" href="./khuyenmai.html">Khuyến mãi</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<label class="hidden lg:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full border border-[#483623] bg-[#2e2318] focus-within:border-primary transition-colors">
+<div class="text-text-secondary flex items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-white focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-[#8a7561] px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal" placeholder="Tìm kiếm món..."/>
+</div>
+</label>
+<div class="flex gap-3">
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 w-10 bg-[#2e2318] hover:bg-[#3d2f21] border border-[#483623] text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-10 lg:px-40 py-5 flex justify-center">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 px-4 py-4 mb-2">
+<a class="text-text-secondary hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Trang chủ</a>
+<span class="text-text-secondary text-sm font-medium leading-normal">/</span>
+<a class="text-text-secondary hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Hỗ trợ</a>
+<span class="text-text-secondary text-sm font-medium leading-normal">/</span>
+<span class="text-white text-sm font-medium leading-normal">Chính sách đổi trả</span>
+</div>
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between gap-6 px-4 pb-8 border-b border-[#332619]">
+<div class="flex flex-col gap-4 max-w-2xl">
+<h1 class="text-white text-4xl sm:text-5xl font-black leading-tight tracking-[-0.033em]">
+                            Chính sách đổi trả <span class="text-primary">Cafe Night</span>
+</h1>
+<p class="text-text-secondary text-lg font-normal leading-relaxed">
+                            Chúng tôi luôn mong muốn mang đến trải nghiệm tốt nhất cho bạn. Nếu có bất kỳ vấn đề gì về đồ uống hoặc bánh ngọt, chúng tôi sẵn sàng hỗ trợ đổi trả theo quy định dưới đây.
+                        </p>
+</div>
+<!-- Abstract decorative element -->
+<div class="hidden md:block w-32 h-32 rounded-full bg-gradient-to-br from-primary/20 to-transparent blur-2xl absolute right-1/4 top-32 pointer-events-none"></div>
+</div>
+<!-- Feature Section: General Rules -->
+<div class="flex flex-col gap-10 px-4 py-12 @container">
+<div class="flex flex-col gap-4">
+<h2 class="text-white tracking-light text-[28px] font-bold leading-tight">
+                            Điều kiện đổi trả
+                        </h2>
+<p class="text-text-secondary text-base font-normal leading-normal max-w-[720px]">
+                            Để đảm bảo quyền lợi của khách hàng và tiêu chuẩn vệ sinh an toàn thực phẩm, Cafe Night áp dụng các điều kiện cơ bản sau:
+                        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Card 1 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#483623] bg-surface-dark p-6 flex-col hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">schedule</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-lg font-bold leading-tight">Thời gian</h3>
+<p class="text-text-secondary text-sm font-normal leading-relaxed">
+                                    Yêu cầu đổi trả trong vòng <strong class="text-white">60 phút</strong> kể từ khi nhận món đối với đồ uống đá xay/kem, và <strong class="text-white">24h</strong> với các loại bánh đóng gói.
+                                </p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#483623] bg-surface-dark p-6 flex-col hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-lg font-bold leading-tight">Tình trạng</h3>
+<p class="text-text-secondary text-sm font-normal leading-relaxed">
+                                    Sản phẩm còn lại ít nhất <strong class="text-white">80%</strong> dung tích hoặc trọng lượng. Giữ nguyên bao bì nếu là sản phẩm đóng gói.
+                                </p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-1 gap-4 rounded-xl border border-[#483623] bg-surface-dark p-6 flex-col hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 rounded-full bg-[#483623] flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">receipt_long</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-lg font-bold leading-tight">Hóa đơn</h3>
+<p class="text-text-secondary text-sm font-normal leading-relaxed">
+                                    Khách hàng vui lòng cung cấp hóa đơn mua hàng gốc hoặc mã đơn hàng điện tử trên ứng dụng/website.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Policies (Accordion) -->
+<div class="flex flex-col px-4 pb-12 gap-8">
+<h2 class="text-white tracking-light text-[28px] font-bold leading-tight">
+                        Chi tiết quy trình &amp; Chính sách
+                    </h2>
+<div class="flex flex-col gap-4">
+<!-- Accordion 1 -->
+<details class="flex flex-col rounded-xl border border-[#483623] bg-surface-dark open:bg-[#221910] overflow-hidden group transition-all" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-6 p-6 select-none bg-surface-dark hover:bg-[#3d2f21] transition-colors">
+<p class="text-white text-base font-bold leading-normal flex items-center gap-3">
+<span class="flex items-center justify-center w-6 h-6 rounded-full bg-primary/20 text-primary text-xs">1</span>
+                                    Quy trình thực hiện đổi trả
+                                </p>
+<div class="text-text-secondary group-open:rotate-180 transition-transform duration-300">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</summary>
+<div class="px-6 pb-6 pt-2 border-t border-[#483623]/50">
+<ul class="list-none flex flex-col gap-3">
+<li class="flex gap-3 items-start">
+<span class="text-primary font-bold mt-0.5">•</span>
+<p class="text-text-secondary text-sm leading-relaxed"><strong class="text-white">Bước 1:</strong> Chụp ảnh sản phẩm rõ nét tình trạng lỗi (đổ, sai món, dị vật...).</p>
+</li>
+<li class="flex gap-3 items-start">
+<span class="text-primary font-bold mt-0.5">•</span>
+<p class="text-text-secondary text-sm leading-relaxed"><strong class="text-white">Bước 2:</strong> Liên hệ ngay hotline <span class="text-primary">1900 1234</span> hoặc nhắn tin qua Fanpage Cafe Night kèm hình ảnh.</p>
+</li>
+<li class="flex gap-3 items-start">
+<span class="text-primary font-bold mt-0.5">•</span>
+<p class="text-text-secondary text-sm leading-relaxed"><strong class="text-white">Bước 3:</strong> Nhân viên xác nhận. Nếu hợp lệ, chúng tôi sẽ giao lại món mới miễn phí trong 30 phút hoặc hoàn tiền.</p>
+</li>
+</ul>
+</div>
+</details>
+<!-- Accordion 2 -->
+<details class="flex flex-col rounded-xl border border-[#483623] bg-surface-dark overflow-hidden group transition-all">
+<summary class="flex cursor-pointer items-center justify-between gap-6 p-6 select-none bg-surface-dark hover:bg-[#3d2f21] transition-colors">
+<p class="text-white text-base font-bold leading-normal flex items-center gap-3">
+<span class="flex items-center justify-center w-6 h-6 rounded-full bg-primary/20 text-primary text-xs">2</span>
+                                    Các trường hợp không được đổi trả
+                                </p>
+<div class="text-text-secondary group-open:rotate-180 transition-transform duration-300">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</summary>
+<div class="px-6 pb-6 pt-2 border-t border-[#483623]/50">
+<p class="text-text-secondary text-sm font-normal leading-relaxed pb-2">
+                                    Chúng tôi xin phép từ chối đổi trả trong các trường hợp sau:
+                                </p>
+<ul class="list-disc list-inside text-text-secondary text-sm leading-relaxed pl-2 space-y-1">
+<li>Sản phẩm đã qua sử dụng quá 20% lượng ban đầu.</li>
+<li>Các sản phẩm hư hỏng do lỗi bảo quản của khách hàng (ví dụ: để kem tan chảy, bánh để nơi nóng ẩm).</li>
+<li>Sản phẩm quà tặng hoặc thuộc chương trình khuyến mãi "Không áp dụng đổi trả".</li>
+<li>Không có hóa đơn hoặc bằng chứng mua hàng.</li>
+</ul>
+</div>
+</details>
+<!-- Accordion 3 -->
+<details class="flex flex-col rounded-xl border border-[#483623] bg-surface-dark overflow-hidden group transition-all">
+<summary class="flex cursor-pointer items-center justify-between gap-6 p-6 select-none bg-surface-dark hover:bg-[#3d2f21] transition-colors">
+<p class="text-white text-base font-bold leading-normal flex items-center gap-3">
+<span class="flex items-center justify-center w-6 h-6 rounded-full bg-primary/20 text-primary text-xs">3</span>
+                                    Chính sách hoàn tiền
+                                </p>
+<div class="text-text-secondary group-open:rotate-180 transition-transform duration-300">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</summary>
+<div class="px-6 pb-6 pt-2 border-t border-[#483623]/50">
+<p class="text-text-secondary text-sm font-normal leading-relaxed">
+                                    Trong trường hợp Cafe Night không thể cung cấp lại món tương tự, chúng tôi sẽ thực hiện hoàn tiền:
+                                </p>
+<div class="mt-3 grid gap-3">
+<div class="flex gap-3 items-center bg-[#221910] p-3 rounded-lg border border-[#483623]">
+<span class="material-symbols-outlined text-primary">payments</span>
+<div class="text-sm">
+<span class="text-white font-medium">Thanh toán tiền mặt:</span>
+<span class="text-text-secondary"> Hoàn tiền mặt trực tiếp tại cửa hàng hoặc chuyển khoản.</span>
+</div>
+</div>
+<div class="flex gap-3 items-center bg-[#221910] p-3 rounded-lg border border-[#483623]">
+<span class="material-symbols-outlined text-primary">credit_card</span>
+<div class="text-sm">
+<span class="text-white font-medium">Thanh toán thẻ/Ví điện tử:</span>
+<span class="text-text-secondary"> Hoàn tiền vào tài khoản gốc trong 3-5 ngày làm việc.</span>
+</div>
+</div>
+</div>
+</div>
+</details>
+</div>
+</div>
+<!-- Return Request Form Section -->
+<div class="flex flex-col px-4 pb-12 gap-8">
+<h2 class="text-white tracking-light text-[28px] font-bold leading-tight">
+                        Gửi yêu cầu đổi trả
+                    </h2>
+<div class="bg-surface-dark border border-[#483623] rounded-xl p-6 md:p-8">
+<form id="return-request-form" class="flex flex-col gap-5">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div>
+<label for="return-order-id" class="text-sm font-medium text-text-secondary mb-2 block">Mã đơn hàng</label>
+<input type="text" id="return-order-id" name="order-id" class="w-full bg-[#221910] border border-[#483623] rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" placeholder="VD: CN-2023-8899" required=""/>
+</div>
+<div>
+<label for="return-phone" class="text-sm font-medium text-text-secondary mb-2 block">Số điện thoại</label>
+<input type="tel" id="return-phone" name="phone" class="w-full bg-[#221910] border border-[#483623] rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" placeholder="Số điện thoại đặt hàng" required=""/>
+</div>
+</div>
+<div>
+<label for="return-reason" class="text-sm font-medium text-text-secondary mb-2 block">Lý do đổi trả</label>
+<select id="return-reason" name="reason" class="w-full bg-[#221910] border border-[#483623] rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary" required="">
+<option value="" disabled="" selected="">Chọn lý do...</option>
+<option value="wrong-item">Giao sai món</option>
+<option value="damaged-item">Sản phẩm bị đổ, hư hỏng</option>
+<option value="quality-issue">Chất lượng không đạt (có dị vật, vị lạ)</option>
+<option value="other">Lý do khác</option>
+</select>
+</div>
+<div>
+<label for="return-details" class="text-sm font-medium text-text-secondary mb-2 block">Mô tả chi tiết</label>
+<textarea id="return-details" name="details" rows="3" class="w-full bg-[#221910] border border-[#483623] rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30 resize-none" placeholder="Vui lòng mô tả rõ hơn về vấn đề bạn gặp phải..."></textarea>
+</div>
+<div>
+<label for="return-image" class="text-sm font-medium text-text-secondary mb-2 block">Ảnh minh chứng (nếu có)</label>
+<input type="file" id="return-image" name="image" accept="image/*" class="w-full text-sm text-text-secondary file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-primary/10 file:text-primary hover:file:bg-primary/20"/>
+</div>
+<button type="submit" class="w-full md:w-auto md:self-start bg-primary text-[#221a11] font-bold py-3 px-8 rounded-lg hover:bg-[#d97b20] transition-colors mt-2">Gửi yêu cầu</button>
+</form>
+</div>
+</div>
+<!-- Contact Support Banner -->
+<div class="px-4 pb-12">
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-primary/10 to-[#2e2318] border border-primary/20 p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+<!-- Decorative bg -->
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="flex flex-col gap-2 z-10 text-center md:text-left">
+<h3 class="text-white text-xl font-bold">Bạn cần hỗ trợ ngay lập tức?</h3>
+<p class="text-text-secondary text-sm max-w-md">Đội ngũ CSKH của Cafe Night luôn sẵn sàng lắng nghe và giải quyết vấn đề của bạn từ 7:00 - 22:00 hàng ngày.</p>
+</div>
+<div class="flex gap-3 z-10">
+<button class="flex items-center gap-2 h-10 px-6 rounded-lg bg-white text-[#221910] font-bold text-sm hover:bg-gray-200 transition-colors">
+<span class="material-symbols-outlined text-[20px]">call</span>
+                                1900 1234
+                            </button>
+<button class="flex items-center gap-2 h-10 px-6 rounded-lg bg-primary text-[#221910] font-bold text-sm hover:bg-[#d97b20] transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                                Chat Zalo
+                            </button>
+</div>
+</div>
+</div>
+<!-- Footer Simple -->
+<footer class="mt-auto border-t border-[#332619] py-8 px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-text-secondary text-sm">© 2024 Cafe Night. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-text-secondary hover:text-primary text-sm" href="./dieukhoan.html">Điều khoản sử dụng</a>
+<a class="text-text-secondary hover:text-primary text-sm" href="./chinhsach.html">Chính sách bảo mật</a>
+</div>
+</footer>
+<script src="../js/doitra.js"></script>
+</div>
+</main>
+</div>
+</body></html>

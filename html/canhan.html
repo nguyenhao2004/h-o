@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cafe Night - Trang Cá Nhân</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221a11",
+                        "surface-dark": "#2c2219",
+                        "surface-light": "#483623",
+                        "text-secondary": "#c9ad92"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "2xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-[#221a11] border-b border-[#483623] px-4 lg:px-10 py-3">
+<div class="layout-container flex items-center justify-between max-w-[1440px] mx-auto w-full">
+<div class="flex items-center gap-4 lg:gap-8">
+<!-- Logo -->
+<div class="flex items-center gap-3 text-primary hover:opacity-90 cursor-pointer">
+
+<a href="../index.html"><span class="material-symbols-outlined text-4xl text-primary">coffee</span>
+</a>
+<a href="../index.html"><h2 class="text-white text-xl lg:text-2xl font-black tracking-tight hidden md:block">Cafe Night</h2>
+</a>    
+</div>
+<!-- Nav Links -->
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-text-secondary hover:text-white text-sm font-medium transition-colors" href="../index.html">Trang chủ</a>
+<a class="text-text-secondary hover:text-white text-sm font-medium transition-colors" href="./lienhe.html">Liên hệ</a>
+<a class="text-text-secondary hover:text-white text-sm font-medium transition-colors" href="./gioithieu.html">Giới thiêu</a>
+<a class="text-text-secondary hover:text-white text-sm font-medium transition-colors" href="./khuyenmai.html">Khuyến mãi</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 lg:gap-8 flex-1 justify-end">
+<!-- Search -->
+<div class="hidden md:flex w-full max-w-xs items-center bg-[#483623] rounded-xl px-4 h-10 group focus-within:ring-2 ring-primary/50 transition-all">
+<span class="material-symbols-outlined text-text-secondary">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-white placeholder:text-text-secondary w-full text-sm ml-2" placeholder="Tìm kiếm món ăn..." type="text"/>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-3">
+
+<button class="flex items-center justify-center w-10 h-10 rounded-xl bg-[#483623] text-white hover:bg-[#5a442e] transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 bg-red-500 w-2 h-2 rounded-full"></span>
+</button>
+<div id="nav-avatar" class="w-10 h-10 rounded-full bg-cover bg-center border-2 border-[#483623] bg-[#221a11] flex items-center justify-center"><span class="material-symbols-outlined text-text-secondary/50">person</span></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Layout -->
+<main class="flex-1 layout-container max-w-[1440px] mx-auto w-full px-4 lg:px-10 py-8 gap-8 flex flex-col lg:flex-row">
+<!-- Sidebar Navigation -->
+<aside class="w-full lg:w-72 flex-shrink-0 flex flex-col gap-6">
+<!-- User Summary Card -->
+<div class="bg-[#2c2219] p-5 rounded-2xl border border-[#483623] flex items-center gap-4">
+<div id="sidebar-avatar" class="w-14 h-14 rounded-full bg-cover bg-center flex-shrink-0 border border-primary/30 bg-[#221a11] flex items-center justify-center"><span class="material-symbols-outlined text-text-secondary/50 text-3xl">person</span></div>
+<div class="flex flex-col overflow-hidden">
+<h3 id="sidebar-user-name" class="text-white font-bold truncate">Họ và Tên</h3>
+<div id="membership-badge" class="hidden items-center gap-1 text-primary text-xs font-medium">
+<span class="material-symbols-outlined text-[14px] fill">workspace_premium</span>
+<span id="membership-tier"></span>
+</div>
+</div>
+</div>
+<!-- Navigation Menu -->
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary text-[#221a11] font-bold shadow-lg shadow-primary/20 transition-all" href="#profile-content">
+<span class="material-symbols-outlined fill">person</span>
+<span>Thông tin chung</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-[#483623] text-text-secondary hover:text-white transition-all group" href="#history-content">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">history</span>
+<span>Lịch sử đơn hàng</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-[#483623] text-text-secondary hover:text-white transition-all group" href="#address-content">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">location_on</span>
+<span>Sổ địa chỉ</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-[#483623] text-text-secondary hover:text-white transition-all group" href="#password-content">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">lock</span>
+<span>Đổi mật khẩu</span>
+</a>
+<div class="h-px bg-[#483623] my-2"></div>
+<button id="logout-button" class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-red-500/10 text-red-400 hover:text-red-300 transition-all w-full text-left">
+<span class="material-symbols-outlined">logout</span>
+<span>Đăng xuất</span>
+</button>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<section class="flex-1 flex flex-col gap-8 min-w-0">
+    <!-- Content for "Thông tin chung" -->
+    <div id="profile-content">
+        <div class="flex flex-col gap-1 mb-8">
+            <h1 class="text-3xl lg:text-4xl font-black tracking-tight text-white">Hồ sơ của tôi</h1>
+            <p class="text-text-secondary">Quản lý thông tin hồ sơ và bảo mật tài khoản</p>
+        </div>
+        <div class="bg-[#2c2219] border border-[#483623] rounded-2xl p-6 lg:p-8">
+            <form id="profile-form" class="flex flex-col md:flex-row gap-8 items-start">
+                <div class="flex flex-col items-center gap-4 w-full md:w-auto md:order-2" id="avatar-picker">
+                    <div class="w-32 h-32 rounded-full bg-[#221a11] border-4 border-[#483623] shadow-xl relative group cursor-pointer flex items-center justify-center overflow-hidden">
+                        <img id="avatar-preview" class="w-full h-full object-cover absolute hidden" alt="Avatar Preview">
+                        <span id="avatar-placeholder-icon" class="material-symbols-outlined text-5xl text-text-secondary/50 group-hover:text-primary transition-colors">add_a_photo</span>
+                        <div class="absolute inset-0 bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <span class="material-symbols-outlined text-white text-3xl">photo_camera</span>
+                        </div>
+                        <input type="file" id="avatar-upload" class="hidden" accept="image/png, image/jpeg, image/gif">
+                    </div>
+                    <button class="text-text-secondary text-sm hover:text-white underline decoration-dashed underline-offset-4">Chọn ảnh</button>
+                    <p class="text-xs text-text-secondary text-center max-w-[200px]">Dụng lượng file tối đa 1 MB<br/>Định dạng: .JPEG, .PNG</p>
+                </div>
+                <div class="flex-1 w-full md:order-1 space-y-5" >
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-medium text-text-secondary">Họ và tên</label>
+                            <input id="full-name-input" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" placeholder="Nhập họ tên" type="text" value=""/>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-medium text-text-secondary">Số điện thoại</label>
+                            <input id="phone-input" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" type="tel" value="0912 *** 789"/>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="text-sm font-medium text-text-secondary">Email</label>
+                        <div class="flex items-center gap-2">
+                            <input id="email-input" class="flex-1 bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" disabled="" type="email" value="hoanguyen@gmail.com"/>
+                            <button class="text-primary hover:text-white text-sm font-bold px-3 py-2 whitespace-nowrap"></button>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-medium text-text-secondary">Ngày sinh</label>
+                            <div class="relative">
+                                <input id="dob-input" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary [color-scheme:dark]" type="date"/>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-medium text-text-secondary">Giới tính</label>
+                            <div class="flex gap-4 mt-2">
+                                <label class="flex items-center gap-2 cursor-pointer group">
+                                    <input type="radio" name="gender" value="female" class="hidden peer" checked>
+                                    <div class="w-5 h-5 rounded-full border-2 border-[#483623] flex items-center justify-center peer-checked:border-primary">
+                                        <div class="w-2.5 h-2.5 rounded-full bg-transparent peer-checked:bg-primary"></div>
+                                    </div>
+                                    <span class="text-text-secondary peer-checked:text-white">Nữ</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer group">
+                                    <input type="radio" name="gender" value="male" class="hidden peer">
+                                    <div class="w-5 h-5 rounded-full border-2 border-[#483623] flex items-center justify-center peer-checked:border-primary">
+                                        <div class="w-2.5 h-2.5 rounded-full bg-transparent peer-checked:bg-primary"></div>
+                                    </div>
+                                    <span class="text-text-secondary peer-checked:text-white">Nam</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer group">
+                                    <input type="radio" name="gender" value="other" class="hidden peer">
+                                    <div class="w-5 h-5 rounded-full border-2 border-[#483623] flex items-center justify-center peer-checked:border-primary">
+                                        <div class="w-2.5 h-2.5 rounded-full bg-transparent peer-checked:bg-primary"></div>
+                                    </div>
+                                    <span class="text-text-secondary peer-checked:text-white">Khác</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-4">
+                        <button type="submit" class="bg-primary hover:bg-[#ff9f3d] text-[#221a11] font-bold py-3 px-8 rounded-xl transition-all transform active:scale-95 shadow-lg shadow-primary/20">
+                            Lưu thay đổi
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Content for "Lịch sử đơn hàng" -->
+    <div id="history-content" class="hidden"> <!-- This ID is correct but the content inside needs IDs -->
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex flex-col gap-1">
+                <h1 class="text-3xl lg:text-4xl font-black tracking-tight text-white">Lịch sử đơn hàng</h1>
+                <p class="text-text-secondary">Theo dõi các đơn hàng đã đặt của bạn</p>
+            </div>
+            <button id="clear-history-btn" class="flex items-center gap-1 text-red-400 text-sm font-bold hover:underline">
+                <span class="material-symbols-outlined text-lg">delete_sweep</span>
+                Xóa lịch sử
+            </button>
+        </div>
+        <div id="order-history-container" class="flex flex-col gap-4"> <!-- This ID is correct -->
+            <!-- Order history items will be injected here by JS -->
+        </div>
+    </div>
+
+    <!-- Content for "Sổ địa chỉ" -->
+    <div id="address-content" class="hidden">
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex flex-col gap-1">
+                <h1 class="text-3xl lg:text-4xl font-black tracking-tight text-white">Sổ địa chỉ</h1>
+                <p class="text-text-secondary">Quản lý địa chỉ giao hàng của bạn</p>
+            </div>
+            <button id="add-new-address-btn" class="flex items-center gap-1 text-primary text-sm font-bold hover:underline">
+                <span class="material-symbols-outlined text-lg">add</span>
+                Thêm mới
+            </button>
+        </div>
+        <div id="address-list-container" class="grid grid-cols-1 xl:grid-cols-2 gap-8"> <!-- This ID is correct -->
+            <!-- Default Address -->
+            <div class="bg-[#2c2219] border border-primary/50 rounded-2xl p-5 relative">
+                <span class="absolute top-4 right-4 bg-primary text-[#221a11] text-[10px] font-bold px-2 py-1 rounded">Mặc định</span>
+                <div class="flex items-start gap-3 mb-3">
+                    <span class="material-symbols-outlined text-primary mt-0.5">home</span>
+                    <div>
+                        <p class="font-bold text-white">Nhà riêng</p>
+                        <p class="text-sm text-text-secondary mt-1 line-clamp-2">123 Đường Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</p>
+                        <p class="text-sm text-text-secondary mt-1">0912 *** 789</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 pl-9 mt-4">
+                    <button class="text-xs text-text-secondary hover:text-white font-medium">Sửa</button>
+                </div>
+            </div>
+            <!-- Secondary Address -->
+            <div class="bg-[#2c2219] border border-[#483623] rounded-2xl p-5 group hover:border-text-secondary/30 transition-colors">
+                <div class="flex items-start gap-3 mb-3">
+                    <span class="material-symbols-outlined text-text-secondary group-hover:text-white mt-0.5 transition-colors">work</span>
+                    <div>
+                        <p class="font-bold text-white">Văn phòng</p>
+                        <p class="text-sm text-text-secondary mt-1 line-clamp-2">Tòa nhà Landmark 81, Quận Bình Thạnh, TP. Hồ Chí Minh</p>
+                        <p class="text-sm text-text-secondary mt-1">0912 *** 789</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 pl-9 mt-4">
+                    <button class="text-xs text-text-secondary hover:text-white font-medium">Sửa</button>
+                    <button class="text-xs text-text-secondary hover:text-red-400 font-medium">Xóa</button>
+                    <button class="text-xs text-primary hover:text-primary/80 font-medium ml-auto">Đặt làm mặc định</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Content for "Đổi mật khẩu" -->
+    <div id="password-content" class="hidden">
+        <div class="flex flex-col gap-1 mb-8">
+            <h1 class="text-3xl lg:text-4xl font-black tracking-tight text-white">Đổi mật khẩu</h1>
+            <p class="text-text-secondary">Để bảo mật tài khoản, vui lòng không chia sẻ mật khẩu cho người khác</p>
+        </div>
+        <form class="bg-[#2c2219] border border-[#483623] rounded-2xl p-6 lg:p-8 max-w-lg" id="password-form">
+            <div class="flex flex-col gap-5">
+                <div class="flex flex-col gap-2">
+                    <label class="text-sm font-medium text-text-secondary">Mật khẩu cũ</label>
+                    <input id="old-password" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary" placeholder="Nhập mật khẩu cũ" type="password" required/>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="text-sm font-medium text-text-secondary">Mật khẩu mới</label>
+                    <input id="new-password" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary" placeholder="Nhập mật khẩu mới" type="password" required/>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="text-sm font-medium text-text-secondary">Xác nhận mật khẩu mới</label>
+                    <input id="confirm-new-password" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary" placeholder="Nhập lại mật khẩu mới" type="password" required/>
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="bg-primary hover:bg-[#ff9f3d] text-[#221a11] font-bold py-3 px-8 rounded-xl transition-all">
+                        Xác nhận
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+</main>
+<!-- Order Detail Modal -->
+<div id="order-detail-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <div id="modal-content" class="bg-[#2c2219] w-full max-w-lg rounded-2xl shadow-xl border border-[#483623] flex flex-col max-h-[90vh] transform scale-95 opacity-0 transition-all duration-300">
+        <!-- Modal Header -->
+        <div class="flex items-center justify-between p-5 border-b border-[#483623]" id="order-detail-modal-header">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary">receipt_long</span>
+                <h3 class="text-white text-lg font-bold">Chi tiết đơn hàng: <span id="modal-order-id"></span></h3>
+            </div>
+            <button id="modal-close-button" class="p-1 rounded-full hover:bg-[#483623] text-text-secondary hover:text-white transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <!-- Modal Body -->
+        <div class="p-6 space-y-6 overflow-y-auto">
+            <!-- Customer Info -->
+            <div id="modal-customer-info" class="space-y-3">
+                <h4 class="text-sm font-bold text-text-secondary uppercase tracking-wider">Thông tin giao hàng</h4>
+                <div class="text-sm space-y-1">
+                    <p class="flex gap-2"><span class="font-medium text-white w-24">Khách hàng:</span> <span id="modal-customer-name" class="text-text-secondary"></span></p>
+                    <p class="flex gap-2"><span class="font-medium text-white w-24">Số điện thoại:</span> <span id="modal-customer-phone" class="text-text-secondary"></span></p>
+                    <p class="flex gap-2 items-start"><span class="font-medium text-white w-24 shrink-0">Địa chỉ:</span> <span id="modal-customer-address" class="text-text-secondary"></span></p>
+                </div>
+            </div>
+            <div class="h-px bg-[#483623]"></div>
+            <!-- Payment Info -->
+            <div id="modal-payment-info" class="space-y-3">
+                <h4 class="text-sm font-bold text-text-secondary uppercase tracking-wider">Thông tin thanh toán</h4>
+                <div class="text-sm space-y-1">
+                    <p class="flex gap-2"><span class="font-medium text-white w-24">Ngày đặt:</span> <span id="modal-order-date" class="text-text-secondary"></span></p>
+                    <p class="flex gap-2"><span class="font-medium text-white w-24">Phương thức:</span> <span id="modal-payment-method" class="text-text-secondary"></span></p>
+                </div>
+            </div>
+            <div class="h-px bg-[#483623]"></div>
+            <!-- Order Items -->
+            <h4 class="text-sm font-bold text-text-secondary uppercase tracking-wider">Các món đã đặt</h4>
+            <div id="modal-order-items" class="space-y-3">
+            <!-- Order items will be injected here by JS -->
+            </div>
+        </div>
+        <!-- Modal Footer -->
+        <div class="p-6 mt-auto border-t border-[#483623] bg-[#221a11] rounded-b-2xl space-y-3">
+            <div class="flex justify-between items-center text-sm text-text-secondary">
+                <span>Tạm tính</span>
+                <span id="modal-subtotal" class="font-medium text-white">0đ</span>
+            </div>
+            <div class="flex justify-between items-center text-sm text-text-secondary">
+                <span>Phí giao hàng</span>
+                <span id="modal-shipping" class="font-medium text-white">0đ</span>
+            </div>
+            <div class="flex justify-between items-center text-sm text-primary">
+                <span>Giảm giá</span>
+                <span id="modal-discount" class="font-medium">-0đ</span>
+            </div>
+            <div class="flex justify-between items-center text-lg font-bold text-white pt-2 border-t border-[#483623]">
+                <span>Tổng cộng</span>
+                <span id="modal-total" class="text-primary text-2xl">0đ</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Add Address Modal -->
+<div id="add-address-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <div id="add-address-modal-content" class="bg-[#2c2219] w-full max-w-lg rounded-2xl shadow-xl border border-[#483623] flex flex-col max-h-[90vh] transform scale-95 opacity-0 transition-all duration-300">
+        <!-- Modal Header -->
+        <div class="flex items-center justify-between p-5 border-b border-[#483623]">
+            <h3 class="text-white text-lg font-bold">Thêm địa chỉ mới</h3>
+            <button id="add-address-modal-close-button" class="p-1 rounded-full hover:bg-[#483623] text-text-secondary hover:text-white transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <!-- Modal Body -->
+        <form id="add-address-form" class="p-6 space-y-5 overflow-y-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="flex flex-col gap-2">
+                    <label class="text-sm font-medium text-text-secondary">Họ và tên</label>
+                    <input name="name" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" placeholder="Nhập họ tên" type="text" required/>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label class="text-sm font-medium text-text-secondary">Số điện thoại</label>
+                    <input name="phone" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30" placeholder="Nhập số điện thoại" type="tel" required/>
+                </div>
+            </div>
+            <div class="flex flex-col gap-2">
+                <label class="text-sm font-medium text-text-secondary">Địa chỉ chi tiết</label>
+                <textarea name="address" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary placeholder:text-white/30 resize-none" placeholder="Nhập số nhà, tên đường, phường/xã..." rows="3" required></textarea>
+            </div>
+            <div class="flex items-center gap-3">
+                <input id="set-default-checkbox" name="isDefault" type="checkbox" class="h-5 w-5 rounded bg-[#483623] border-[#674d32] text-primary focus:ring-primary">
+                <label for="set-default-checkbox" class="text-sm text-text-secondary cursor-pointer">Đặt làm địa chỉ mặc định</label>
+            </div>
+        </form>
+        <!-- Modal Footer -->
+        <div class="p-6 mt-auto border-t border-[#483623] bg-[#221a11] rounded-b-2xl flex justify-end gap-3">
+            <button id="add-address-cancel-btn" type="button" class="bg-[#483623] hover:bg-[#5a442e] text-white font-bold py-2 px-6 rounded-xl transition-colors">
+                Hủy
+            </button>
+            <button id="add-address-save-btn" type="submit" form="add-address-form" class="bg-primary hover:bg-[#ff9f3d] text-[#221a11] font-bold py-2 px-6 rounded-xl transition-colors">
+                Lưu
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Membership Registration Modal -->
+<div id="membership-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <div id="membership-modal-content" class="bg-[#2c2219] w-full max-w-md rounded-2xl shadow-xl border border-[#483623] flex flex-col transform scale-95 opacity-0 transition-all duration-300">
+        <!-- Modal Header -->
+        <div class="flex items-center justify-between p-5 border-b border-[#483623]">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary">workspace_premium</span>
+                <h3 class="text-white text-lg font-bold">Đăng ký thành viên</h3>
+            </div>
+            <button id="membership-modal-close" class="p-1 rounded-full hover:bg-[#483623] text-text-secondary hover:text-white transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <!-- Modal Body -->
+        <div class="p-6 text-center">
+            <p class="text-text-secondary mb-6 text-sm">Trở thành thành viên để nhận các ưu đãi độc quyền, tích điểm đổi quà và các thông báo khuyến mãi sớm nhất.</p>
+            <form id="membership-form" class="space-y-4 text-left">
+                <div class="flex flex-col gap-2">
+                    <label for="membership-name" class="text-sm font-medium text-text-secondary">Họ và tên</label>
+                    <input type="text" id="membership-name" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary" placeholder="Nhập họ tên của bạn" required>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label for="membership-email" class="text-sm font-medium text-text-secondary">Email</label>
+                    <input type="email" id="membership-email" class="w-full bg-[#483623] border-none rounded-xl px-4 py-3 text-white focus:ring-2 focus:ring-primary" placeholder="Email đã đăng ký tài khoản" readonly>
+                </div>
+            </form>
+        </div>
+        <!-- Modal Footer -->
+        <div class="p-6 mt-auto border-t border-[#483623] bg-[#221a11] rounded-b-2xl flex justify-end gap-3">
+            <button id="membership-cancel-btn" type="button" class="bg-[#483623] hover:bg-[#5a442e] text-white font-bold py-2 px-6 rounded-xl transition-colors">
+                Để sau
+            </button>
+            <button id="membership-confirm-btn" type="button" class="bg-primary hover:bg-[#ff9f3d] text-[#221a11] font-bold py-2 px-6 rounded-xl transition-colors">
+                Hoàn tất đăng ký
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="../js/canhan.js"></script>
+</body></html>

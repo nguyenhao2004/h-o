@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Giới thiệu Cafe Night</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "surface-dark": "#342a20",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Be Vietnam Pro", sans-serif;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col font-display selection:bg-primary selection:text-white">
+<header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/95 backdrop-blur-md">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between gap-4">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 group" href="../index.html">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-xl">local_cafe</span>
+</div>
+<h1 class="text-lg font-bold tracking-tight text-white group-hover:text-primary transition-colors">Cafe Night</h1>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors" href="../index.html">Trang chủ</a>
+<a class="text-sm font-medium text-primary" href="#">Câu Chuyện</a>
+<a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors" href="./lienhe.html">Liên hệ</a>
+<a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors" href="./khuyenmai.html">Khuyến mãi</a>
+</nav>
+</div>
+<div class="hidden sm:flex flex-1 max-w-md">
+<div class="relative w-full">
+
+
+<button class="flex md:hidden h-10 w-10 items-center justify-center rounded-xl hover:bg-white/10 text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="relative h-[300px] md:h-[400px] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAGoW9iFcvg1Z29SW8Skmhckyve7e1xXY6a-u1ItlIk8BNGT-DMFa6QXDpClPHsj3WirS2HmnsAZxhrj8koVh6oXYD-T7TlkfD88KGkDEv0VTWw6r2b3smUBcwohqfb6KxJ230y44SwJGdCmddLucEXKLMHudzZHxFJ3KVVF9IhFjpyrK9HtDDFrP2ecDmpuSJP_rIiQWYRBvehZLU44lRin7lv70wRAZu3eXzGlDYxhTTTNsf786ZcHzahwbyL1-bGrAwK91ImlArj');"></div>
+<div class="absolute inset-0 bg-black/60"></div>
+<div class="relative h-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-center text-center">
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-2 animate-fade-in-up">Về chúng tôi</span>
+<h1 class="text-4xl md:text-6xl font-bold text-white mb-6">Về Cafe Night</h1>
+<p class="text-gray-300 text-base md:text-lg max-w-2xl">Hơn cả một quán cà phê, chúng tôi là nơi lưu giữ những khoảnh khắc và kết nối cảm xúc qua hương vị đậm đà.</p>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+<section id="story">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<div class="space-y-8 order-2 lg:order-1">
+<div class="space-y-6">
+<span class="text-primary font-bold tracking-widest uppercase text-sm flex items-center gap-2">
+<span class="w-8 h-[2px] bg-primary"></span>
+                            Câu chuyện thương hiệu
+                        </span>
+<h2 class="text-3xl md:text-5xl font-bold text-white leading-tight">Từ hạt cà phê nhỏ bé đến hành trình đánh thức đam mê</h2>
+<div class="space-y-4 text-gray-400 leading-relaxed text-justify">
+<p class="text-lg text-white font-medium">Cafe Night không được sinh ra trong phòng họp, mà bắt đầu từ những đêm thức trắng tìm kiếm hương vị hoàn hảo của người sáng lập.</p>
+<p>Thành lập năm 2015 tại một góc phố cổ Hà Nội, chúng tôi mang trong mình sứ mệnh kết nối những tâm hồn đồng điệu. Từng hạt cà phê Robusta Buôn Ma Thuột đậm đà hay Arabica Cầu Đất thơm nồng đều được chúng tôi tuyển chọn bằng tay và rang xay với tất cả sự trân trọng. Với Cafe Night, cà phê không chỉ là thức uống, mà là chất xúc tác cho những câu chuyện chưa kể và những ý tưởng táo bạo.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+<div class="bg-surface-dark p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-colors">
+<div class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined">diamond</span>
+</div>
+<h3 class="text-white font-bold mb-2">Chất lượng thượng hạng</h3>
+<p class="text-sm text-gray-400">Cam kết sử dụng nguồn nguyên liệu sạch, quy trình pha chế chuẩn xác giữ trọn hương vị nguyên bản.</p>
+</div>
+<div class="bg-surface-dark p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-colors">
+<div class="w-10 h-10 bg-primary/20 rounded-lg flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<h3 class="text-white font-bold mb-2">Kết nối cảm xúc</h3>
+<p class="text-sm text-gray-400">Tạo ra không gian ấm cúng nơi mỗi khách hàng đều tìm thấy sự bình yên và cảm hứng.</p>
+</div>
+</div>
+<div class="relative pl-6 border-l-4 border-primary/50 py-2">
+<span class="text-5xl text-white/10 absolute -top-4 left-2 font-serif">"</span>
+<p class="text-lg italic text-gray-300 font-medium">"Chúng tôi không chỉ bán cà phê. Chúng tôi bán những khoảnh khắc mà bạn thưởng thức nó."</p>
+<div class="mt-3 flex items-center gap-3">
+<div class="h-8 w-8 rounded-full bg-gray-600 overflow-hidden">
+<div class="w-full h-full bg-gradient-to-br from-primary to-orange-800"></div>
+</div>
+<div>
+<p class="text-white font-bold text-sm">Nguyễn Văn An</p>
+<p class="text-primary text-xs uppercase tracking-wider">Founder &amp; CEO</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative order-1 lg:order-2">
+<div class="relative h-[500px] lg:h-[640px] w-full rounded-2xl overflow-hidden shadow-2xl group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDGtb6ix76xzZl6NWvFcw0HRGJgfxlSG4zL7PG4Iw1wsCxPtLP0fPk0FcKkvyJLdaPxyWC_7N63rbZPc2xSk-eVpe_4WYbOQv2Q6Y1RT7XbXFoLKZ_Uoo0xU0I9Q9ZYB_zqeAjgoxTTvASFCuhdklsD35LsFlEEu41mGN_zv61-2S7l6RqewTA4aX53n2ayEUPtISGLR87aGCk8YPSKdmsIV-Iwuj5UqYJiO6OKXUuewgJjEE0SyZJww6JMOUqqj3nNYGS98gBGHJvN');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 pb-10">
+<div class="grid grid-cols-3 gap-4 border-t border-white/20 pt-6 backdrop-blur-sm">
+<div>
+<div class="text-3xl lg:text-4xl font-black text-white mb-1">2015</div>
+<div class="text-[10px] lg:text-xs text-primary uppercase font-bold tracking-wider">Năm thành lập</div>
+</div>
+<div>
+<div class="text-3xl lg:text-4xl font-black text-white mb-1">20+</div>
+<div class="text-[10px] lg:text-xs text-primary uppercase font-bold tracking-wider">Chi nhánh</div>
+</div>
+<div>
+<div class="text-3xl lg:text-4xl font-black text-white mb-1">50K+</div>
+<div class="text-[10px] lg:text-xs text-primary uppercase font-bold tracking-wider">Khách hàng</div>
+</div>
+</div>
+</div>
+</div>
+<div class="hidden lg:block absolute top-12 -left-12 bg-surface-dark/95 backdrop-blur-md p-6 rounded-xl shadow-xl border border-white/10 max-w-[280px]">
+<h4 class="text-white font-bold mb-4 flex items-center gap-2 border-b border-white/10 pb-2">
+<span class="material-symbols-outlined text-primary">flag</span>
+                            Cột mốc đáng nhớ
+                        </h4>
+<ul class="relative space-y-6 pl-2">
+<div class="absolute left-[13px] top-2 bottom-2 w-[1px] bg-white/10"></div>
+<li class="relative flex gap-4 text-sm group/item">
+<span class="relative z-10 w-2 h-2 mt-1.5 rounded-full bg-primary ring-4 ring-surface-dark"></span>
+<div>
+<span class="block font-bold text-white">2015</span>
+<span class="text-gray-400 text-xs">Cửa hàng đầu tiên tại Phố Cổ</span>
+</div>
+</li>
+<li class="relative flex gap-4 text-sm group/item">
+<span class="relative z-10 w-2 h-2 mt-1.5 rounded-full bg-gray-500 group-hover/item:bg-primary transition-colors ring-4 ring-surface-dark"></span>
+<div>
+<span class="block font-bold text-white">2018</span>
+<span class="text-gray-400 text-xs">Mở rộng 5 chi nhánh TP.HCM</span>
+</div>
+</li>
+<li class="relative flex gap-4 text-sm group/item">
+<span class="relative z-10 w-2 h-2 mt-1.5 rounded-full bg-gray-500 group-hover/item:bg-primary transition-colors ring-4 ring-surface-dark"></span>
+<div>
+<span class="block font-bold text-white">2020</span>
+<span class="text-gray-400 text-xs">Ra mắt dòng Cold Brew Signature</span>
+</div>
+</li>
+<li class="relative flex gap-4 text-sm group/item">
+<span class="relative z-10 w-2 h-2 mt-1.5 rounded-full bg-gray-500 group-hover/item:bg-primary transition-colors ring-4 ring-surface-dark"></span>
+<div>
+<span class="block font-bold text-white">2023</span>
+<span class="text-gray-400 text-xs">Top 10 thương hiệu F&amp;B được yêu thích</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="career">
+<div class="text-center mb-12">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Cơ hội nghề nghiệp</span>
+<h2 class="text-3xl md:text-4xl font-bold text-white mt-2">Gia nhập đội ngũ Cafe Night</h2>
+<p class="text-gray-400 mt-4 max-w-2xl mx-auto">Chúng tôi luôn tìm kiếm những mảnh ghép tài năng và nhiệt huyết để cùng nhau xây dựng văn hóa cà phê độc đáo.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-dark p-8 rounded-2xl border border-white/5 hover:border-primary/50 transition-all hover:-translate-y-1 duration-300 group flex flex-col">
+<div class="h-14 w-14 bg-primary/20 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-2xl">coffee_maker</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Barista Chuyên Nghiệp</h3>
+<p class="text-gray-400 text-sm mb-4 font-medium">Full-time • TP.HCM</p>
+<ul class="text-gray-500 text-sm mb-8 space-y-3 flex-grow">
+<li class="flex items-start gap-2"><span class="text-primary">•</span> Pha chế các loại cà phê máy và thủ công theo tiêu chuẩn.</li>
+<li class="flex items-start gap-2"><span class="text-primary">•</span> Sáng tạo công thức đồ uống mới theo mùa.</li>
+</ul>
+<a href="./ungtuyen.html?job=barista" data-job="barista" class="w-full py-3 rounded-xl border border-white/10 text-white font-medium hover:bg-primary hover:border-primary transition-colors flex items-center justify-center gap-2 group-hover:bg-primary/10 group-hover:text-primary group-hover:hover:text-white group-hover:hover:bg-primary">
+                            Ứng tuyển ngay <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface-dark p-8 rounded-2xl border border-white/5 hover:border-primary/50 transition-all hover:-translate-y-1 duration-300 group flex flex-col">
+<div class="h-14 w-14 bg-primary/20 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-2xl">restaurant_menu</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Nhân viên Phục vụ</h3>
+<p class="text-gray-400 text-sm mb-4 font-medium">Part-time • Ca tối</p>
+<ul class="text-gray-500 text-sm mb-8 space-y-3 flex-grow">
+<li class="flex items-start gap-2"><span class="text-primary">•</span> Phục vụ khách hàng tại bàn chu đáo, tận tâm.</li>
+<li class="flex items-start gap-2"><span class="text-primary">•</span> Đảm bảo vệ sinh khu vực làm việc và không gian quán.</li>
+</ul>
+<a href="./ungtuyen.html?job=waiter" data-job="waiter" class="w-full py-3 rounded-xl border border-white/10 text-white font-medium hover:bg-primary hover:border-primary transition-colors flex items-center justify-center gap-2 group-hover:bg-primary/10 group-hover:text-primary group-hover:hover:text-white group-hover:hover:bg-primary">
+                            Ứng tuyển ngay <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface-dark p-8 rounded-2xl border border-white/5 hover:border-primary/50 transition-all hover:-translate-y-1 duration-300 group flex flex-col">
+<div class="h-14 w-14 bg-primary/20 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-2xl">manage_accounts</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Quản lý Cửa hàng</h3>
+<p class="text-gray-400 text-sm mb-4 font-medium">Full-time • TP.HCM</p>
+<ul class="text-gray-500 text-sm mb-8 space-y-3 flex-grow">
+<li class="flex items-start gap-2"><span class="text-primary">•</span> Quản lý vận hành hàng ngày và đội ngũ nhân sự.</li>
+<li class="flex items-start gap-2"><span class="text-primary">•</span> Báo cáo doanh thu, quản lý kho hàng và đặt hàng.</li>
+</ul>
+<a href="./ungtuyen.html?job=manager" data-job="manager" class="w-full py-3 rounded-xl border border-white/10 text-white font-medium hover:bg-primary hover:border-primary transition-colors flex items-center justify-center gap-2 group-hover:bg-primary/10 group-hover:text-primary group-hover:hover:text-white group-hover:hover:bg-primary">
+                            Ứng tuyển ngay <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section id="news">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Tin tức &amp; Sự kiện</span>
+<h2 class="text-3xl md:text-4xl font-bold text-white mt-2">Nhịp sống Cafe Night</h2>
+</div>
+<a class="inline-flex items-center gap-2 text-gray-400 hover:text-primary transition-colors font-medium" href="../html/khuyenmai.html">
+                        Xem tất cả tin tức <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<article class="group cursor-pointer">
+<div class="relative h-60 rounded-2xl overflow-hidden mb-5 shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZUE8XAW17SIDj7sjJQhqU6svewoTIrXa40MRrdWaRnzkHY5h1HJGmYP0s_he5sCZwuCt7FdgIEkJeIkvYlr3rRuW0d7vJcvnS2969hBuYzcYl_oqdQHIKkiNu4oGUWD6tZbt1IvMbAidKw5xq383tA45WBfBsvFtopg9Ohr1FyN5nkqXxq7i-qgQ6OVe6cc66haNRcTThjhIVo-HRIsAymHHfMFU9OsXMUbDtlVIKx4hKvX_2IVoV8HNYBAEZJk5ak0mRmyl2_sAg');"></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-sm">SỰ KIỆN</div>
+</div>
+<div class="flex items-center gap-2 text-gray-500 text-xs mb-3 font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>15 Tháng 10, 2023</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3 group-hover:text-primary transition-colors leading-tight">Workshop: Bí mật đằng sau ly Cold Brew hoàn hảo</h3>
+<p class="text-gray-400 text-sm line-clamp-2 leading-relaxed">Cùng các chuyên gia của Cafe Night khám phá quy trình ngâm ủ cà phê lạnh 24 giờ để tạo ra hương vị mượt mà khó quên.</p>
+</article>
+<article class="group cursor-pointer">
+<div class="relative h-60 rounded-2xl overflow-hidden mb-5 shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtuBhQWzpetiI4AaCVbwvTZJRNr-dABf4L45WjGpQpkNY8c_FQxYvP5uifXLe05vaamMkRzQo3H_aj_jedzaZdtHR-b3Rq9IlMGpv1OatoTktQ18eJxahscK89yEOMzGC8A_CvXA5GmpqsdxvVwiy4nhfR5kRJ2zFvioG--77X-8EkbyWE8EvpDAa4-PAcH7EzBqdYX-vcCoOm77wE1qJedsvOo-VL4OcFBhmTbE2eR6LK_vCsA-HHNFcQA-JjgNGJv9Osy4hfyRMg');"></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute top-4 left-4 bg-white text-background-dark text-xs font-bold px-3 py-1.5 rounded-lg shadow-sm">TIN TỨC</div>
+</div>
+<div class="flex items-center gap-2 text-gray-500 text-xs mb-3 font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>10 Tháng 10, 2023</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3 group-hover:text-primary transition-colors leading-tight">Ra mắt Menu bánh ngọt mùa Thu: Ngọt ngào &amp; Tinh tế</h3>
+<p class="text-gray-400 text-sm line-clamp-2 leading-relaxed">Sự kết hợp ngọt ngào giữa Tiramisu cổ điển và hương vị hạt dẻ cười mới lạ, mang đến trải nghiệm mùa thu trọn vẹn.</p>
+</article>
+<article class="group cursor-pointer">
+<div class="relative h-60 rounded-2xl overflow-hidden mb-5 shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2JlOIMOFvUeZcLwsRba935fXdjMzC4kHwDYVq8yy6MY6ms-Fd4Yiu01hamUM0EAsHLnGEN8-DWQMYL8AAFOB0BwrRdkg7DlO154uKoC-7VtK813_NqQG44d_J904ZH-2osvMVBAcglCGLrfCp6_guRw5F1dtGogVwVdCw8u95OCO83nnuwoKOcxHt73SHXZGcYGf9QqiHQgoedDWOjqPf0Rt9VpgGpyA4XJVBsE0jvZhEwmRdYZY9Yqtud8VQAgxuYbDHeoMWe_GH');"></div>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+<div class="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-sm">KHUYẾN MÃI</div>
+</div>
+<div class="flex items-center gap-2 text-gray-500 text-xs mb-3 font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>01 Tháng 10, 2023</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-3 group-hover:text-primary transition-colors leading-tight">Happy Hour: Mua 1 Tặng 1 mỗi tối thứ Ba</h3>
+<p class="text-gray-400 text-sm line-clamp-2 leading-relaxed">Chương trình ưu đãi đặc biệt dành cho tất cả các loại Cocktail và Mocktail từ 18:00 đến 21:00 hàng tuần.</p>
+</article>
+</div>
+</section>
+<section class="bg-gradient-to-br from-surface-dark to-[#2a221a] rounded-3xl p-8 md:p-12 lg:p-16 border border-white/5 relative overflow-hidden shadow-2xl" id="partnership">
+<div class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -mb-20 -ml-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 relative z-10">
+<div class="flex flex-col justify-center">
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-2">Liên hệ hợp tác</span>
+<h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Trở thành đối tác chiến lược của Cafe Night</h2>
+<p class="text-gray-300 mb-8 leading-relaxed text-lg">
+                            Chúng tôi luôn hoan nghênh cơ hội hợp tác với các nhà cung cấp nguyên liệu, đối tác mặt bằng và các nhà đầu tư nhượng quyền thương hiệu. Hãy cùng nhau lan tỏa giá trị cà phê Việt.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-center gap-5">
+<div class="h-12 w-12 rounded-full bg-background-dark border border-white/10 flex items-center justify-center text-primary shadow-lg">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 uppercase tracking-wider font-bold">Email hợp tác</p>
+<p class="text-white font-medium text-lg">partners@cafenight.vn</p>
+</div>
+</div>
+<div class="flex items-center gap-5">
+<div class="h-12 w-12 rounded-full bg-background-dark border border-white/10 flex items-center justify-center text-primary shadow-lg">
+<span class="material-symbols-outlined">phone_in_talk</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 uppercase tracking-wider font-bold">Hotline B2B</p>
+<p class="text-white font-medium text-lg">(+84) 90 123 4567</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-background-dark/50 p-8 rounded-2xl border border-white/10 backdrop-blur-md shadow-xl">
+<h3 class="text-white font-bold text-xl mb-6">Gửi thông tin cho chúng tôi</h3>
+<form class="space-y-5">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div>
+<label class="block text-xs font-bold text-gray-400 mb-2 uppercase tracking-wide">Họ và tên</label>
+<input class="w-full bg-surface-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary focus:border-transparent placeholder-gray-600 transition-all outline-none" placeholder="Nguyễn Văn A" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-gray-400 mb-2 uppercase tracking-wide">Số điện thoại</label>
+<input class="w-full bg-surface-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary focus:border-transparent placeholder-gray-600 transition-all outline-none" placeholder="090..." type="tel"/>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold text-gray-400 mb-2 uppercase tracking-wide">Email</label>
+<input class="w-full bg-surface-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary focus:border-transparent placeholder-gray-600 transition-all outline-none" placeholder="email@company.com" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-gray-400 mb-2 uppercase tracking-wide">Nội dung hợp tác</label>
+<textarea class="w-full bg-surface-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary focus:border-transparent placeholder-gray-600 transition-all outline-none resize-none" placeholder="Tôi muốn hợp tác về..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-primary/20 transform active:scale-95" type="submit">Gửi yêu cầu hợp tác</button>
+</form>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-surface-dark mt-auto border-t border-white/5">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+<div class="col-span-1 lg:col-span-1">
+<div class="flex items-center gap-2 mb-4 text-white">
+<span class="material-symbols-outlined text-3xl text-primary">local_cafe</span>
+<h2 class="text-2xl font-bold">Cafe Night</h2>
+</div>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Nơi hương vị cà phê thăng hoa cùng không gian ấm cúng. Trải nghiệm ẩm thực đêm độc đáo ngay tại trung tâm thành phố.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-background-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="font-bold text-xs">FB</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-background-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="font-bold text-xs">IG</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-background-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="font-bold text-xs">TT</span>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-white font-bold mb-4">Về chúng tôi</h3>
+<ul class="space-y-3 text-sm text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="./cauchuyen.html#story">Câu chuyện thương hiệu</a></li>
+<li><a class="hover:text-primary transition-colors" href="./cauchuyen.html#career">Cơ hội nghề nghiệp</a></li>
+<li><a class="hover:text-primary transition-colors" href="./khuyenmai.html">Tin tức &amp; Sự kiện</a></li>
+<li><a class="hover:text-primary transition-colors" href="./hoptac.html">Liên hệ hợp tác</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold mb-4">Hỗ trợ khách hàng</h3>
+<ul class="space-y-3 text-sm text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Trung tâm trợ giúp</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Chính sách giao hàng</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Chính sách đổi trả</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Phương thức thanh toán</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold mb-4">Liên hệ</h3>
+<ul class="space-y-4 text-sm text-gray-400">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">location_on</span>
+<span>123 Đường Cà Phê, Quận 1, TP. Hồ Chí Minh</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">call</span>
+<span>1900 123 456</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span>hello@cafenight.vn</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+<p>© 2024 Cafe Night. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Điều khoản sử dụng</a>
+<a class="hover:text-white transition-colors" href="#">Chính sách bảo mật</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="../js/cauchuyen.js"></script>
+</body></html>
